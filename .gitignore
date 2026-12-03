@@ -1,0 +1,35 @@
+# ============================================================
+# HINOTOHITSUJI vault — git sync rules
+# Desktop syncs with the Obsidian Git plugin, Android with the
+# GitSync app. Everything below is either device-local state
+# or a secret, and must NEVER be committed.
+# ============================================================
+
+# --- Device-local Obsidian state ---
+# Window layout, open tabs, pane sizes: each device keeps its own.
+# Syncing these is the #1 cause of merge conflicts between desktop and phone.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# The enabled-plugins list is per-device. If a plugin fails to load on one
+# device, Obsidian may drop it from this list, which would then disable the
+# plugin on every other device after the next sync. (Mobile must NOT have
+# "Git" enabled — the GitSync app owns syncing there.)
+.obsidian/community-plugins.json
+
+# Obsidian's trash folder (used when "Delete files to Obsidian trash" is on)
+.trash/
+
+# --- Secrets ---
+# The Obsidian Git plugin stores your GitHub username + personal access token
+# IN PLAINTEXT in this file. Never let it reach the remote.
+.obsidian/plugins/obsidian-git/data.json
+
+# NOTE: .obsidian/plugins/tasknotes/data.json IS intentionally tracked —
+# TaskNotes' mobile guide says plugin settings and .base views should sync
+# across devices. If you ever enable Google/Outlook calendar sync inside
+# TaskNotes, check whether it stores tokens there before keeping it tracked.
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
