@@ -11,6 +11,9 @@
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 
+# Keyboard shortcuts are per-device too.
+.obsidian/hot-keys.json
+
 # The enabled-plugins list is per-device. If a plugin fails to load on one
 # device, Obsidian may drop it from this list, which would then disable the
 # plugin on every other device after the next sync. (Mobile must NOT have

@@ -21,9 +21,6 @@ tagged `#habit`** with an `area: "[[Areas/…]]"` property (see the example in
 
 ## Sync architecture
 
-Full step-by-step for both devices (including authentication and
-troubleshooting): see [SETUP.md](SETUP.md).
-
 - **Desktop:** the [Obsidian Git](https://github.com/Vinzent03/obsidian-git) plugin
   auto-commits and pushes on a timer, and auto-pulls on startup.
 - **Android:** the [GitSync](https://github.com/ViscousPot/GitSync) app clones/pushes
