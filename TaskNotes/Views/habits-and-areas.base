@@ -1,0 +1,45 @@
+# Habits & Areas
+
+filters:
+  and:
+    - file.hasTag("task")
+    - file.hasTag("archived") != true
+
+views:
+  - type: tasknotesTaskList
+    name: "Habits"
+    filters:
+      and:
+        - file.hasTag("habit")
+        - recurrence.isEmpty() == false
+    order:
+      - status
+      - priority
+      - scheduled
+      - due
+      - recurrence
+      - complete_instances
+      - area
+    sort:
+      - column: scheduled
+        direction: ASC
+  - type: tasknotesTaskList
+    name: "By area"
+    filters:
+      and:
+        - status != "done"
+    order:
+      - status
+      - priority
+      - due
+      - scheduled
+      - projects
+      - contexts
+      - area
+      - file.tags
+    sort:
+      - column: status
+        direction: ASC
+    groupBy:
+      property: area
+      direction: ASC
