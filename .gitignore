@@ -20,9 +20,11 @@
 # Obsidian's trash folder (used when "Delete files to Obsidian trash" is on)
 .trash/
 
-# --- Secrets ---
-# The Obsidian Git plugin stores your GitHub username + personal access token
-# IN PLAINTEXT in this file. Never let it reach the remote.
+# --- Per-device plugin state ---
+# Obsidian Git plugin settings. Kept out of the repo so each device keeps its
+# own sync timers. Note: on desktop (plugin ≥ 2.4x) credentials do NOT live in
+# this file — the plugin uses the system git credential manager; on mobile the
+# token sits in the OS secret storage and this file only references it.
 .obsidian/plugins/obsidian-git/data.json
 
 # NOTE: .obsidian/plugins/tasknotes/data.json IS intentionally tracked —
