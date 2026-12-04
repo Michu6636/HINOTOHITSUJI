@@ -1,10 +1,7 @@
-# All Tasks
-
 filters:
   and:
     - file.hasTag("task")
     - file.inFolder("TaskNotes/Archive") != true
-
 formulas:
   priorityWeight: if(priority=="none",0,if(priority=="low",1,if(priority=="normal",2,if(priority=="high",3,-1))))
   daysUntilDue: if((due.isEmpty() == false), ((number(date(due)) - number(today())) / 86400000).floor(), null)
@@ -46,27 +43,26 @@ formulas:
   urgencyScore: if(due.isEmpty() && scheduled.isEmpty(), formula.priorityWeight, formula.priorityWeight + max(0, 10 - if(formula.daysUntilNext, formula.daysUntilNext, 0)) + (1 - ((number(date(formula.nextDate)) - number(date(date(formula.nextDate).format("YYYY-MM-DD")))) / 86400000)))
   timeTrackedFormatted: if(timeEntries, if(list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) >= 60, (if(((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) / 60).floor()) >= 1000 || ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) / 60).floor()) <= -1000, ("" + ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) / 60).floor())).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) / 60).floor()))) + "h " + if(((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) % 60).round()) >= 1000 || ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) % 60).round()) <= -1000, ("" + ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) % 60).round())).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + ((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0) % 60).round()))) + "m"), (if((list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0).round()) >= 1000 || (list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0).round()) <= -1000, ("" + (list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0).round())).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + (list(timeEntries).filter(value.endTime).map((number(date(value.endTime)) - number(date(value.startTime))) / 60000).reduce(acc + value, 0).round()))) + "m")), (if((0) >= 1000 || (0) <= -1000, ("" + (0)).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + (0))) + "m"))
   dueDateDisplay: if(due.isEmpty(), "", if(date(due).format("YYYY-MM-DD") == today().format("YYYY-MM-DD"), "Today", if(date(due).format("YYYY-MM-DD") == (today() + "1 day").format("YYYY-MM-DD"), "Tomorrow", if(date(due).format("YYYY-MM-DD") == (today() - "1 day").format("YYYY-MM-DD"), "Yesterday", if(date(due) < today(), (if((formula.daysUntilDue * -1) == 1, (if((formula.daysUntilDue * -1) >= 1000 || (formula.daysUntilDue * -1) <= -1000, ("" + (formula.daysUntilDue * -1)).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + (formula.daysUntilDue * -1))) + " day ago"), (if((formula.daysUntilDue * -1) >= 1000 || (formula.daysUntilDue * -1) <= -1000, ("" + (formula.daysUntilDue * -1)).replace(/\B(?=(\d{3})+(?!\d))/g, ","), ("" + (formula.daysUntilDue * -1))) + " days ago"))), if(date(due).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD"), date(due).format("ddd"), date(due).format("MMM D")))))))
-
 views:
   - type: tasknotesTaskList
-    name: "Today"
+    name: Today
     filters:
       and:
         - file.hasTag("archived") != true
         - or:
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
         - or:
-          - and:
-            - due.isEmpty() == false
-            - date(due).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
-          - and:
-            - scheduled.isEmpty() == false
-            - date(scheduled).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+            - and:
+                - due.isEmpty() == false
+                - date(due).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
+            - and:
+                - scheduled.isEmpty() == false
+                - date(scheduled).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")
     order:
       - status
       - priority
@@ -80,10 +76,10 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: formula.urgencyScore
+      - property: formula.urgencyScore
         direction: DESC
   - type: tasknotesTaskList
-    name: "Inbox"
+    name: Inbox
     filters:
       and:
         - file.hasTag("archived") != true
@@ -91,12 +87,12 @@ views:
         - due.isEmpty()
         - scheduled.isEmpty()
         - or:
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
     order:
       - status
       - priority
@@ -110,10 +106,10 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: tasknotes_manual_order
+      - property: tasknotes_manual_order
         direction: DESC
   - type: tasknotesTaskList
-    name: "Archived"
+    name: Archived
     filters:
       and:
         - file.hasTag("archived")
@@ -130,30 +126,13 @@ views:
       - complete_instances
       - file.tasks
   - type: tasknotesTaskList
-    name: "Manual Order"
+    name: Manual Order
     filters:
       and:
         - file.hasTag("archived") != true
-    order:
-      - status
-      - priority
-      - due
-      - scheduled
-      - projects
-      - contexts
-      - file.tags
-      - blockedBy
-      - recurrence
-      - complete_instances
-      - file.tasks
-    sort:
-      - column: tasknotes_manual_order
-        direction: DESC
     groupBy:
       property: status
       direction: ASC
-  - type: tasknotesTaskList
-    name: "All Tasks"
     order:
       - status
       - priority
@@ -167,29 +146,40 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: due
+      - property: tasknotes_manual_order
+        direction: DESC
+  - type: tasknotesTaskList
+    name: All Tasks
+    order:
+      - status
+      - priority
+      - due
+      - scheduled
+      - projects
+      - contexts
+      - file.tags
+      - blockedBy
+      - recurrence
+      - complete_instances
+      - file.tasks
+    sort:
+      - property: due
         direction: ASC
   - type: tasknotesTaskList
-    name: "Not Blocked"
+    name: Not Blocked
     filters:
       and:
         - file.hasTag("archived") != true
-        # Incomplete tasks
         - or:
-          # Non-recurring task that's not in any completed status
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          # Recurring task where today is not in complete_instances
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
-        # Not blocked by any incomplete tasks
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
         - or:
-          # No blocking dependencies at all
-          - blockedBy.isEmpty()
-          # All blocking tasks are completed (filter returns only incomplete, then check if empty)
-          - "list(blockedBy).filter(file(if(value.isType(\"object\"), value.uid, value)).properties.status != \"done\").isEmpty()"
+            - blockedBy.isEmpty()
+            - list(blockedBy).filter(file(if(value.isType("object"), value.uid, value)).properties.status != "done").isEmpty()
     order:
       - status
       - priority
@@ -203,31 +193,27 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: formula.urgencyScore
+      - property: formula.urgencyScore
         direction: DESC
   - type: tasknotesTaskList
-    name: "Overdue"
+    name: Overdue
     filters:
       and:
         - file.hasTag("archived") != true
-        # Incomplete tasks
         - or:
-          # Non-recurring task that's not in any completed status
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          # Recurring task where today is not in complete_instances
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
-        # Due or scheduled in the past
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
         - or:
-          - and:
-            - due.isEmpty() == false
-            - date(due) < today()
-          - and:
-            - scheduled.isEmpty() == false
-            - date(scheduled) < today()
+            - and:
+                - due.isEmpty() == false
+                - date(due) < today()
+            - and:
+                - scheduled.isEmpty() == false
+                - date(scheduled) < today()
     order:
       - status
       - priority
@@ -241,33 +227,29 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: formula.urgencyScore
+      - property: formula.urgencyScore
         direction: DESC
   - type: tasknotesTaskList
-    name: "This Week"
+    name: This Week
     filters:
       and:
         - file.hasTag("archived") != true
-        # Incomplete tasks
         - or:
-          # Non-recurring task that's not in any completed status
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          # Recurring task where today is not in complete_instances
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
-        # Due or scheduled this week
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
         - or:
-          - and:
-            - due.isEmpty() == false
-            - date(due).format("YYYY-MM-DD") >= today().format("YYYY-MM-DD")
-            - date(due).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD")
-          - and:
-            - scheduled.isEmpty() == false
-            - date(scheduled).format("YYYY-MM-DD") >= today().format("YYYY-MM-DD")
-            - date(scheduled).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD")
+            - and:
+                - due.isEmpty() == false
+                - date(due).format("YYYY-MM-DD") >= today().format("YYYY-MM-DD")
+                - date(due).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD")
+            - and:
+                - scheduled.isEmpty() == false
+                - date(scheduled).format("YYYY-MM-DD") >= today().format("YYYY-MM-DD")
+                - date(scheduled).format("YYYY-MM-DD") <= (today() + "7 days").format("YYYY-MM-DD")
     order:
       - status
       - priority
@@ -281,24 +263,20 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: formula.urgencyScore
+      - property: formula.urgencyScore
         direction: DESC
   - type: tasknotesTaskList
-    name: "Unscheduled"
+    name: Unscheduled
     filters:
       and:
         - file.hasTag("archived") != true
-        # Incomplete tasks
         - or:
-          # Non-recurring task that's not in any completed status
-          - and:
-            - recurrence.isEmpty()
-            - status != "done"
-          # Recurring task where today is not in complete_instances
-          - and:
-            - recurrence.isEmpty() == false
-            - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
-        # No due date and no scheduled date
+            - and:
+                - recurrence.isEmpty()
+                - status != "done"
+            - and:
+                - recurrence.isEmpty() == false
+                - complete_instances.map(date(value).format("YYYY-MM-DD")).contains(today().format("YYYY-MM-DD")) != true
         - date(due).isEmpty()
         - date(scheduled).isEmpty()
     order:
@@ -314,5 +292,5 @@ views:
       - complete_instances
       - file.tasks
     sort:
-      - column: status
+      - property: status
         direction: ASC

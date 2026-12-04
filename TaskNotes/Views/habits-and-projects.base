@@ -1,13 +1,10 @@
-# Habits & Projects
-
 filters:
   and:
     - file.hasTag("task")
     - file.hasTag("archived") != true
-
 views:
   - type: tasknotesTaskList
-    name: "Habits"
+    name: Habits
     filters:
       and:
         - file.hasTag("habit")
@@ -20,13 +17,16 @@ views:
       - recurrence
       - complete_instances
     sort:
-      - column: scheduled
+      - property: scheduled
         direction: ASC
   - type: tasknotesTaskList
-    name: "By project"
+    name: By project
     filters:
       and:
         - status != "done"
+    groupBy:
+      property: projects
+      direction: ASC
     order:
       - status
       - priority
@@ -36,8 +36,5 @@ views:
       - contexts
       - file.tags
     sort:
-      - column: status
+      - property: status
         direction: ASC
-    groupBy:
-      property: projects
-      direction: ASC
