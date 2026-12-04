@@ -23,14 +23,11 @@ that belongs to it: documents, records, plans.
   Krasmore, Petsamo, Prompts and Docs sat among the real areas, and the folder
   stopped meaning anything.
 
-## Starter list
+## Current areas
 
-Rename, add, delete as yours take shape:
+- Health *(convention example — becomes a real area when its docs port over)*
+- Japanese *(created 2026-12 for the migration)*
+- Chinese *(created 2026-12 for the migration)*
+- Ant Keeping *(created 2026-12 for the migration)*
 
-- Health *(example folder exists)*
-- Work
-- Finance
-- Home
-- Learning
-- Relationships
-- Creative
+Add as they take shape — only genuine ongoing domains.
