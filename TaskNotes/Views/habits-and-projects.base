@@ -1,34 +1,39 @@
-filters:
-  and:
-    - file.hasTag("task")
-    - file.inFolder("TaskNotes/Archive") != true
-    - file.hasTag("archived") != true
 views:
   - type: tasknotesTaskList
     name: Habits
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("habit")
         - recurrence.isEmpty() == false
         - status != "done"
         - status != "cancelled"
+        - file.inFolder("TaskNotes/Archive") != true
+        - file.hasTag("archived") != true
     order:
       - status
       - priority
       - scheduled
       - due
+      - projects
       - recurrence
       - complete_instances
     sort:
       - property: scheduled
         direction: ASC
+    groupBy:
+      property: projects
+      direction: ASC
   - type: tasknotesTaskList
     name: By project
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("habit") != true
         - status != "done"
         - status != "cancelled"
+        - file.inFolder("TaskNotes/Archive") != true
+        - file.hasTag("archived") != true
     order:
       - status
       - priority
@@ -43,3 +48,38 @@ views:
     groupBy:
       property: projects
       direction: ASC
+  - type: table
+    name: Areas & Projects
+    filters:
+      and:
+        - file.hasTag("archived") != true
+        - or:
+            - note.type == "area"
+            - note.type == "project"
+            - file.hasTag("area")
+            - file.hasTag("project")
+    order:
+      - file.name
+      - status
+      - review
+      - file.tags
+  - type: tasknotesCalendar
+    name: Calendar (No Habits)
+    filters:
+      and:
+        - file.hasTag("task")
+        - file.hasTag("habit") != true
+        - file.inFolder("TaskNotes/Archive") != true
+        - file.hasTag("archived") != true
+    order:
+      - status
+      - priority
+      - due
+      - scheduled
+      - projects
+      - contexts
+      - file.tags
+      - blockedBy
+      - recurrence
+      - complete_instances
+      - file.tasks
