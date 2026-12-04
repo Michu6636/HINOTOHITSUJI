@@ -1,6 +1,8 @@
 ---
 type: project
 status: active
+tags:
+  - project
 ---
 
 # UNMdP 2027

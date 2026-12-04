@@ -1,6 +1,6 @@
 views:
   - type: tasknotesTaskList
-    name: Habits
+    name: "Habits"
     filters:
       and:
         - file.hasTag("task")
@@ -25,7 +25,7 @@ views:
       property: projects
       direction: ASC
   - type: tasknotesTaskList
-    name: By project
+    name: "By project"
     filters:
       and:
         - file.hasTag("task")
@@ -49,13 +49,11 @@ views:
       property: projects
       direction: ASC
   - type: tasknotesTaskList
-    name: Areas & Projects
+    name: "Areas and Projects"
     filters:
       and:
         - file.hasTag("archived") != true
         - or:
-            - note.type == "area"
-            - note.type == "project"
             - file.hasTag("area")
             - file.hasTag("project")
     order:
@@ -64,7 +62,7 @@ views:
       - review
       - file.tags
   - type: tasknotesCalendar
-    name: Calendar (No Habits)
+    name: "Calendar No Habits"
     filters:
       and:
         - file.hasTag("task")
