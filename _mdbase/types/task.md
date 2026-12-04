@@ -7,6 +7,8 @@ match:
   where:
     tags:
       contains: task
+  expr:
+    $expr: '!file.path.startsWith("TaskNotes/Archive/")'
 schema:
   dialect: json-schema-2020-12
   value:
@@ -444,6 +446,9 @@ x-tasknotes-generator:
     - timeEntries
     - timeEstimate
     - title
+  excluded_folders:
+    - TaskNotes/Archive
+  exclusion_expression: '!file.path.startsWith("TaskNotes/Archive/")'
 ---
 
 # Task
