@@ -1,6 +1,6 @@
 views:
   - type: tasknotesTaskList
-    name: "Habits"
+    name: Habits
     filters:
       and:
         - file.hasTag("task")
@@ -10,6 +10,9 @@ views:
         - status != "cancelled"
         - file.inFolder("TaskNotes/Archive") != true
         - file.hasTag("archived") != true
+    groupBy:
+      property: projects
+      direction: ASC
     order:
       - status
       - priority
@@ -21,11 +24,8 @@ views:
     sort:
       - property: scheduled
         direction: ASC
-    groupBy:
-      property: projects
-      direction: ASC
   - type: tasknotesTaskList
-    name: "By project"
+    name: By project
     filters:
       and:
         - file.hasTag("task")
@@ -34,6 +34,9 @@ views:
         - status != "cancelled"
         - file.inFolder("TaskNotes/Archive") != true
         - file.hasTag("archived") != true
+    groupBy:
+      property: projects
+      direction: ASC
     order:
       - status
       - priority
@@ -45,11 +48,8 @@ views:
     sort:
       - property: scheduled
         direction: ASC
-    groupBy:
-      property: projects
-      direction: ASC
   - type: tasknotesTaskList
-    name: "Areas and Projects"
+    name: Areas and Projects
     filters:
       and:
         - file.hasTag("archived") != true
@@ -62,7 +62,7 @@ views:
       - review
       - file.tags
   - type: tasknotesCalendar
-    name: "Calendar No Habits"
+    name: Calendar No Habits
     filters:
       and:
         - file.hasTag("task")
