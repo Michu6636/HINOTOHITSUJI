@@ -4,46 +4,33 @@ type: index
 
 # Areas
 
-Ongoing life domains — unlike projects, they have **no finish line**. One note
-per area lives in this folder.
+Ongoing life domains — no finish line, unlike projects. Each area is a
+**folder** here that contains its index note of the same name plus everything
+that belongs to it: documents, records, plans.
 
 ## Conventions
 
-- One note per area, named the way you want it to appear in views (e.g.
-  `Health.md`, `Work.md`).
-- Attach an area to a task with the frontmatter property
-  `area: "[[Areas/Health]]"`. To get it into the task creation modal and
-  natural-language parsing, register `area` as a custom field under
-  **Settings → TaskNotes → Task Properties**.
-- Group any list or board by `area` — see the "By area" view in
-  `TaskNotes/Views/habits-and-areas.base`.
-- Each area note carries a review cadence (`review: weekly | monthly`) so
-  nothing rots silently.
+- One folder per area: `Areas/Health/` containing `Health.md` (the index note).
+- The index note carries the `#area` tag, a review cadence (`review: weekly`
+  or `monthly`), and links to the documents inside the folder.
+- **Areas are projects.** A task links to an area exactly like any project:
+  `+Health` in the creation modal. There is no separate "area" field — the
+  area/project distinction (ongoing vs time-boxed) lives in the folder and the
+  `#area` tag, not in task frontmatter. (Merged model, agreed 2026-12.)
+- **The rule:** only genuine ongoing life domains live here. A finished
+  effort → `Projects/`. A reusable document → `Reference/` (or the area folder
+  when it is area-specific). This rule is exactly what 2026 violated —
+  Krasmore, Petsamo, Prompts and Docs sat among the real areas, and the folder
+  stopped meaning anything.
 
 ## Starter list
 
 Rename, add, delete as yours take shape:
 
-- Health
+- Health *(example folder exists)*
 - Work
-- Finances
+- Finance
 - Home
 - Learning
 - Relationships
 - Creative
-
-## New area note — template
-
-```markdown
----
-type: area
-review: monthly
----
-# <Name>
-
-**Why it matters:**
-
-**Current focus:**
-
-**Review notes:**
-```
