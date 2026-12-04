@@ -4,6 +4,7 @@
 filters:
   and:
     - file.hasTag("task")
+    - file.inFolder("TaskNotes/Archive") != true
     - file.hasTag("archived") != true
 
 formulas:
