@@ -10,9 +10,6 @@ views:
         - status != "cancelled"
         - file.inFolder("TaskNotes/Archive") != true
         - file.hasTag("archived") != true
-    groupBy:
-      property: projects
-      direction: ASC
     order:
       - status
       - priority
@@ -24,6 +21,9 @@ views:
     sort:
       - property: scheduled
         direction: ASC
+    groupBy:
+      property: projects
+      direction: ASC
   - type: tasknotesTaskList
     name: By project
     filters:
@@ -34,9 +34,6 @@ views:
         - status != "cancelled"
         - file.inFolder("TaskNotes/Archive") != true
         - file.hasTag("archived") != true
-    groupBy:
-      property: projects
-      direction: ASC
     order:
       - status
       - priority
@@ -48,7 +45,10 @@ views:
     sort:
       - property: scheduled
         direction: ASC
-  - type: table
+    groupBy:
+      property: projects
+      direction: ASC
+  - type: tasknotesTaskList
     name: Areas & Projects
     filters:
       and:
