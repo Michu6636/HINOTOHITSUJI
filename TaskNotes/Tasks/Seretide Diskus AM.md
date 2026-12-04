@@ -10,5 +10,7 @@ dateModified: 2026-12-03T22:34:48-03:00
 tags:
   - habit
   - task
+projects:
+  - "[[Health]]"
 timeEstimate: 1
 ---

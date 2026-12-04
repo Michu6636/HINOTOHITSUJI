@@ -1,6 +1,7 @@
 filters:
   and:
     - file.hasTag("task")
+    - file.inFolder("TaskNotes/Archive") != true
     - file.hasTag("archived") != true
 views:
   - type: tasknotesTaskList
@@ -9,6 +10,8 @@ views:
       and:
         - file.hasTag("habit")
         - recurrence.isEmpty() == false
+        - status != "done"
+        - status != "cancelled"
     order:
       - status
       - priority
@@ -23,10 +26,9 @@ views:
     name: By project
     filters:
       and:
+        - file.hasTag("habit") != true
         - status != "done"
-    groupBy:
-      property: projects
-      direction: ASC
+        - status != "cancelled"
     order:
       - status
       - priority
@@ -36,5 +38,8 @@ views:
       - contexts
       - file.tags
     sort:
-      - property: status
+      - property: scheduled
         direction: ASC
+    groupBy:
+      property: projects
+      direction: ASC
