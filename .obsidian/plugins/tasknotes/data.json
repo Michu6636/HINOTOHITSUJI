@@ -2,7 +2,7 @@
   "vaultTimeZone": "",
   "dateDisplayFormat": "default",
   "tasksFolder": "TaskNotes/Tasks",
-  "moveArchivedTasks": false,
+  "moveArchivedTasks": true,
   "archiveFolder": "TaskNotes/Archive",
   "taskTag": "task",
   "taskIdentificationMethod": "tag",
@@ -10,10 +10,10 @@
   "hideIdentifyingTagsMode": "all",
   "taskPropertyName": "",
   "taskPropertyValue": "",
-  "excludedFolders": "",
+  "excludedFolders": "TaskNotes/Archive",
   "defaultTaskPriority": "normal",
   "defaultTaskStatus": "open",
-  "taskFilenameFormat": "zettel",
+  "taskFilenameFormat": "title",
   "storeTitleInFilename": true,
   "customFilenameTemplate": "{{title}}",
   "occurrenceFilenameTemplate": "",
@@ -56,7 +56,7 @@
     "defaultShowDue": true,
     "defaultShowTimeEntries": false,
     "defaultShowRecurring": true,
-    "enableTimeblocking": false,
+    "enableTimeblocking": true,
     "defaultShowTimeblocks": true,
     "defaultTimeblockColor": "#6366f1",
     "timeblockAttachmentSearchOrder": "name-asc",
@@ -82,7 +82,7 @@
   "disableOverlayOnAlias": false,
   "enableInstantTaskConvert": true,
   "useDefaultsOnInstantConvert": true,
-  "preserveCheckboxOnConvert": false,
+  "preserveCheckboxOnConvert": true,
   "taskModalTabMovesFocus": true,
   "enableNaturalLanguageInput": true,
   "nlpDefaultToScheduled": true,
@@ -127,11 +127,14 @@
       "{file.path|n(Path)}"
     ],
     "requiredTags": [],
-    "includeFolders": [],
+    "includeFolders": [
+      "Areas",
+      "Projects"
+    ],
     "propertyKey": "",
     "propertyValue": ""
   },
-  "inlineTaskConvertFolder": "{{currentNotePath}}",
+  "inlineTaskConvertFolder": "",
   "suggestionDebounceMs": 0,
   "fieldMapping": {
     "id": "id",
@@ -216,8 +219,19 @@
       "excludeFromCycle": false,
       "nextStatus": "open",
       "order": 3,
-      "autoArchive": false,
-      "autoArchiveDelay": 5
+      "autoArchive": true,
+      "autoArchiveDelay": 1440
+    },
+    {
+      "id": "cancelled",
+      "value": "cancelled",
+      "label": "Cancelled",
+      "color": "#666666",
+      "isCompleted": true,
+      "excludeFromCycle": true,
+      "order": 4,
+      "autoArchive": true,
+      "autoArchiveDelay": 1440
     }
   ],
   "customPriorities": [
@@ -252,7 +266,7 @@
   ],
   "showReleaseNotesOnUpdate": true,
   "checkForUpdatesOnStartup": true,
-  "showTrackedTasksInStatusBar": false,
+  "showTrackedTasksInStatusBar": true,
   "autoStopTimeTrackingOnComplete": true,
   "autoStopTimeTrackingNotification": false,
   "showRelationships": true,
