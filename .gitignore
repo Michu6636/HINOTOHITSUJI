@@ -38,3 +38,6 @@
 # --- OS noise ---
 .DS_Store
 Thumbs.db
+# --- Migration staging kit (sandbox-local, for the Dec 31 cutover).
+# Dot-prefixed: hidden from Obsidian. Never committed. ---
+.migration-staging/
