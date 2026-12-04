@@ -1,6 +1,7 @@
 ---
 type: area
-#area
+tags:
+  - area
 review: weekly
 ---
 
