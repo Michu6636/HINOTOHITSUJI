@@ -1,0 +1,1024 @@
+---
+id: 27a20aef-6770-4325-b6b5-04b1b34e06d7
+status: open
+priority: normal
+scheduled: 2027-01-01
+recurrence: DTSTART:20270101;FREQ=DAILY
+recurrence_anchor: scheduled
+dateCreated: 2026-12-03T22:34:48-03:00
+dateModified: 2026-12-03T22:34:48-03:00
+tags:
+  - habit
+  - task
+projects:
+  - "[[Japanese]]"
+timeEstimate: 30
+---
+
+
+Actions that qualify:
+- Chatting with Japanese natives in Japanese.
+- Writing Japanese essays, journal entries, etc.
+- Taking Japanese JLPT exams.
+- Output.
+
+## Grammar practice prompts:
+- [[Japanese grammar coach]]
+- [[Japanese grammar examiner]]
+
+### Resources:
+[Don's Japanese Conjugation Drill](https://wkdonc.github.io/conjugation/drill.html)
+[Japanese Conjugation Practice](https://baileysnyder.com/jconj/)
+[renshuu.org](https://app.renshuu.org/index.php?page=user/getting_started2)
+
+# Checklist backbone for Japanese:
+
+### 💡 How to use this for spoken fluency:
+*   **Active Output (Learn to Speak):** Memorize and actively practice everything in **N5, N4, N3, and the Spoken/Casual section**. 
+*   **Passive Input (Learn to Read/Listen):** Study **N2 and N1** so you recognize them in news, books, and anime, but *do not* worry about using them in daily conversation.
+
+# 🟢 JLPT N5: The Absolute Basics
+
+- [x] だ - To be, Is
+- [x] です - To be, Is
+- [x] は - As for... (Highlights sentence topic)
+- [x] も - Also, Too, As well, Even, Either, Neither
+- [x] これ - This
+- [x] それ - That
+- [x] あれ - That (over there)
+- [x] の - Indicates possession
+- [x] いい - い-Adjective meaning 'good'
+- [x] い-Adjectives - い-Adjective
+- [x] な-Adjectives - な-Adjective
+- [x] か - Question marking particle
+- [x] が - Subject marking particle, Identification particle
+- [x] よ - Emphasis (Sentence ending particle)
+- [x] ね - Isn't it?, Right? (Sentence ending particle)
+- [x] る-Verb (Dictionary) - る + ます (Ichidan Verbs)
+- [x] う-Verb (Dictionary) - う + ます (Godan Verbs)
+- [x] を - Object marking particle
+- [x] ます - Polite Verb Endings
+- [x] る-Verb (Negative) - Will/Does/Do (not)
+- [x] う-Verb (Negative) - Will/Does/Do (not)
+- [x] と - And
+- [x] ここ - Here, This place
+- [x] そこ - There, That place
+- [x] あそこ - Over there
+- [x] で - At, In
+- [x] に - In, At, To, For, On
+- [x] でしょう - Right?, Probably, Isn't it?
+- [x] だろう - Right?, Probably, Isn't it?
+- [x] がある - To be, There is
+- [x] がいる - To be, There is, To remain (in a state)
+- [x] この - This
+- [x] その - That
+- [x] あの - That (over there)
+- [ ] ～んです・のです - Explanatory, Emphasis, The fact is
+- [x] の (Questions) - Contextual and Explanatory Questions
+- [x] い-Adjective (Past) - Was, Were (Past tense)
+- [x] い-Adjective + Noun - い-Adjective + (Noun)
+- [x] な-Adjective + Noun - な-Adjective + (Noun)
+- [x] へいく - To go to, To head toward
+- [x] する - To do, To make into
+- [x] くる - To come
+- [x] る-Verb (Past) - る - Verbs (Past tense)
+- [x] う-Verb (Past) - う - Verbs (Past tense)
+- [x] 好き - Like, Fond of
+- [x] きらい - Dislike, Not fond of
+- [x] のがすき - Like doing, Love doing
+- [x] がある + Noun - がある + (Noun)
+- [x] い-Adjectives くない - Not (Adjective)
+- [x] ので - Because, So, Since, The reason being
+- [x] から - Because, Since
+- [x] けど・だけど - But, However
+- [x] る-Verb (Negative-Past) - る - Verbs (Negative-past tense)
+- [x] う-Verb (Negative-Past) - う - Verbs (Negative-past tense)
+- [x] Verb + て - ～て (Conjunction)
+- [x] ている① - Is, Am, Are (~ing)
+- [x] へ - To, Toward
+- [x] Verb + にいく - To go ~, To go in order to ~
+- [x] 誰 - Who
+- [x] なぜ - Why
+- [x] どうして - Why
+- [x] なんで - Why
+- [x] い-Adjective (Predicate) - い-Adjective + です (Predicate)
+- [x] な-Adjective だ - な-Adjective + だ (Predicate)
+- [x] だった・でした - Was, Were (Past tense)
+- [x] じゃない - Is not, Isn't
+- [x] じゃなかった - Was not, Wasn't
+- [x] い-Adjective くなかった - Was not, Wasn't (Adjective)
+- [x] って - Casual quotation
+- [x] Verbs (Non-past) - Verb (Non-Past)
+- [x] Verb［た・ている］+ Noun - ～た + (Noun)
+- [x] が・の (Subject) - Particle Swapping
+- [x] な - な (Prohibitive)
+- [x] だけ - Only, Just
+- [x] どれ - Which (of three or more)
+- [x] どこ - Where
+- [x] どの - Which (of three or more), What (kind)
+- [x] ている② - State of being, Has (have) done
+- [ ] てから - Once...is done, Once...happens, After doing
+- [x] Verb + て+ B - ～て (Sequence)
+- [x] もう - Already, Anymore
+- [x] まだ - Still
+- [x] まだ～ていません - Still haven't done (something)
+- [x] てもいい - It is alright/fine/okay even if, Can/may, ~ is also okay
+- [x] たい - Want to do
+- [ ] たり～たりする - Things like ~ and ~
+- [x] けっこう - Quite, A lot, Fairly, Rather
+- [x] たくさん - Many, A lot of, Plenty, Enough
+- [x] まえに - Before, In front of
+- [x] くらい ① - About, Approximately
+- [x] Noun + まで - Until, Till, To (but no further than)
+- [x] Verb + まで - Until (something) happens
+- [x] すぎる - Too much, Very
+- [x] にする - To decide on, To choose, To make something into, To view something as
+- [x] ～になる・～くなる - To become (Adjective)
+- [x] のなかで～がいちばん～ - Out of ~, ~ is the best/most ~
+- [x] より～のほうが - To be more ~ than ~
+- [ ] なにか・なにも - Something, Nothing, Anything, Not anything, Some kind of, Not any kind of
+- [ ] 誰か・どこか・誰も・どこも - Someone, Somewhere, Not anyone, Not anywhere
+- [x] ましょう - Let's, Shall we (Polite volitional)
+- [x] ～ましょうか - Shall we, Shall I
+- [x] ませんか - Won't you, Would you not, Why don't we
+- [x] Verb + てもいい - ～てもいい (Verb)
+- [x] てください - Please do (Polite request)
+- [ ] ないでください - Please don't (Polite request)
+- [ ] てはいけない - Must not, May not
+- [ ] なくてはいけない - Must do, Have to do
+- [ ] なくてはならない - Must do, Have to do
+- [ ] たほうがいい - It'd be better to, Should do
+- [ ] ないほうがいい - It'd be better not to, Shouldn't do
+- [ ] なくちゃ・なきゃ - Must do, Have to do
+- [x] や - Things like, And the like
+- [x] たことがある - Have done before
+- [x] ている③ - Has/have done, Is ~ing (Repetition)
+- [x] Adjective + て・Noun + で - ～て (Adjectives and Nouns)
+- [x] Adjective + て + B - ～て (Qualities and States)
+- [x] のがへた - To be bad at, Poor at, Unskillful
+- [x] のがじょうず - To be good at, Proficient
+- [x] Adjective + の(は) - (Adjective) + のは
+- [x] あげる - To give (away), To present, To provide
+- [x] くれる - To give (me), To be given
+- [x] もらう - To receive, To get, To obtain
+- [x] けれども - But, Although
+- [x] つもりだ - To plan to, To intend to
+- [x] でも - Or something, Any... (with question words), No matter (who)
+- [x] やすい - Easy to, Likely to
+
+---
+
+# 🟡 JLPT N4: Expressive Communication
+
+- [x] にくい - Difficult to, Hard to
+- [x] づらい - Hard to, Tough to, Painful to, Difficult to
+- [x] だんだん - Gradually, Little by little, Step by step
+- [ ] どんどん - Progressively, Rapidly increasing, More and more
+- [x] ～ら - We, Them, They, These, Those
+- [x] ていく - To ~ and go, To go on, To start
+- [x] てくる - To come to, To become, To continue, To be starting to, Has been ~ing
+- [x] かた - Way of ~ing, How to ~, Manner of ~ing
+- [x] だけで - Just by, Just with
+- [x] だが・ですが - But, Still, However, Nevertheless
+- [x] なくて - なくて (Sequence)
+- [ ] ないで - Without doing, Not ~ and ~
+- [ ] Verb［れる・られる］ - れる・られる (Passive)
+- [ ] 他動詞・自動詞 - Done through action vs. occurring on its own
+- [x] なおす - To do over, To redo
+- [ ] ということ - ~ing, The ~ that ~ (Nominalization)
+- [x] とき - When, At the time of
+- [x] まず - To start with, Firstly
+- [x] まで - Even, To even, To the extent of
+- [ ] までに - By ~, By the time that ~, Before ~
+- [ ] また - Also, As well, Moreover, Again, Additionally
+- [x] はじめる - To start, To begin to
+- [x] おわる - To finish, To end
+- [ ] ごろ - Around, About
+- [x] あとで - After, Later
+- [ ] ていた - Was doing ~
+- [x] に (Frequency) - Times (In each time period), Every, Frequency of
+- [ ] とうとう - Finally, After all
+- [x] より - More than, Over
+- [ ] ごとに - Each, Every
+- [ ] なるべく - As ~ as possible, Wherever practicable
+- [ ] るところだ - About to, On the verge of
+- [ ] のに - Despite, Although, Even though
+- [ ] とおもう - I think
+- [x] など - Such as, Things like, Etc., And so on
+- [x] みたい - Like, Similar to, Resembling
+- [x] こと - Converting a verb into a noun
+- [ ] そう - Look like, Appear, Seem, Have a feeling that
+- [x] さ - Converting adjectives to nouns
+- [ ] とか～とか - Among other things, For example, Such as
+- [ ] そういう - Like that, Kind of
+- [ ] Verb[よう] - う・よう (Volitional)
+- [ ] ようだ - It seems that, It appears that, It looks like
+- [ ] ぜんぜん - (Not) at all
+- [ ] かな - I wonder
+- [x] あまり～ない - Not very, Not much, Not really, Hardly
+- [x] ば - If… then, (Conditional)
+- [ ] なら - Were it, If, If it's the case, As for (Conditional)
+- [ ] がる - To feel, To think, To act as if, To want, To desire
+- [ ] がする - To give off, Smell, Sound, Taste, Sensation
+- [ ] する (Have/Wear) - Have (a feature), Wear (an accessory)
+- [ ] たがる - To want to (Third person)
+- [ ] かもしれない - Might, Maybe, Probably
+- [ ] みたいに・みたいな - Like, Similar to, Resembling
+- [ ] そうに・そうな - Seem, Look like, Sound
+- [ ] のように・のような - Like (Noun), Similar to (Noun)
+- [ ] 〜ようと思う・〜おうと思う - I think I will, I think I shall, Going to, Gonna (Volitional + と思う)
+- [x] く・に - ～ly (Describing verbs), Adverbs
+- [ ] ～にする・～くする - Adjective + する, To make something/someone (more)
+- [ ] くは - Emphasis and Contrast
+- [ ] といい - I hope, I wish, You should, It would be good
+- [ ] ようになる - To reach the point that, To come to be that, To turn into
+- [ ] まい～のように - Almost every ~, Nearly every ~, On a ~ basis
+- [ ] じゃないか - Isn't it?, Is it not?
+- [ ] らしい ① - Seems like, Apparently, I heard
+- [ ] ておく - To do something in advance
+- [ ] がほしい - To want something, To be in need of
+- [ ] てほしい - I want you to
+- [ ] ときいた - I heard that
+- [ ] 聞こえる - To be audible, To sound (like), (Can) hear, To be heard
+- [ ] 見える - To be visible, To seem, To be in sight
+- [ ] だす - To suddenly begin, To start doing
+- [ ] ～代 - Teens, Twenties, Thirties, 1910s, 20s/30s
+- [ ] かかる (Time/Price) - Costs (money), Takes (time)
+- [ ] する (Cost) - Cost (money), Run you about (a certain price)
+- [x] Number + も - Emphasis, As ~ as, Not even
+- [ ] ほとんど - Almost all, Most, Hardly any, Few (Adverbial noun)
+- [ ] そんな・こんな・あんな・どんな - Such a・Kind of, Something like ~
+- [ ] 各 - Each, Every, Respective, Various
+- [ ] の次に - Next to (rank), Second to, Ranked after
+- [ ] 以上 ① - More than (or equal to), Over・(and) above, Any more・Greater, Exceeding
+- [ ] いか - Less than (or equal to), Under・(and) below, Any less・fewer, Not exceeding
+- [ ] いがい - Except・besides, Other than, With the exception of
+- [ ] ずっと ① - Continuously, All throughout, Entire time, Ever (since), The whole time, All the way
+- [ ] だいたい - Most・mostly, Adequately・generally, For the most part, Roughly・approximately, In the first place
+- [ ] のなかで - In, Among, Within
+- [ ] ように・ような - As・like, Just like
+- [x] Number/Amount + は - (Amount) + は
+- [x] なん + counter + か - なん + (Counter) + か
+- [x] 真(っ) - Completely, Exactly, Right
+- [x] Number + しか〜ない - (Number) + しか〜ない
+- [x] ～は～の一つだ - 〜 is one of (many) 〜
+- [x] ～ない～はない - There is not ~ that is not/does not
+- [x] すこしも～ない - Not even a little, Not at all, Not in the least, Never
+- [ ] すくなくない - Quite a few, Quite a lot, Many, Not a few, Not a little
+- [ ] ばあいは - In the event of, In the case of
+- [x] Verb[て] - ～て (Casual Request)
+- [ ] てよかった - I'm glad that
+- [ ] Verb［せる・させる］ - せる・させる (Causative)
+- [ ] といってもいい - You could say, You might say
+- [x] ても - Even if, Even though
+- [ ] てしまう・ちゃう - To do something by accident, To finish completely・totally, Unfortunately
+- [x] Verb[て] + B - ～て (Reasons and Causes)
+- [ ] Causative-Passive - させられる (Causative-Passive)
+- [x] Verb[て]・Noun[で] + B - ～て (Means and Manner)
+- [ ] てある - Something is done, Has been done, Remaining state
+- [ ] ように～てほしい - Want ~ to ~ like ~, Want ~ to be able to ~, Want ~ to ~ in the way of ~
+- [ ] ているあいだに - While, During the time that ~
+- [x] なくてもいい - Don't have to
+- [ ] てみる - To try to
+- [ ] てすみません - I'm sorry for
+- [ ] てあげる - To do something for someone, As a favor for
+- [ ] てくれる - To do something for someone (usually you)
+- [ ] てもらう - To get someone to do, To have someone do
+- [ ] なさい - Command to do
+- [ ] Verb[ないで] - ないで (Casual Request)
+- [ ] てくれてありがとう - Thank you for ~ ing
+- [ ] てくれない・てもらえない - Won't you?, Will you?, Could you?, Can you?, Would you?
+- [ ] ～のだろうか - I wonder...
+- [x] お～になる - To do (Honorific)
+- [ ] なさる - To do (Honorific)
+- [x] お～ください - Please do (Honorific)
+- [ ] いらっしゃる - To be (Honorific), To come (Honorific), To go (Honorific)
+- [ ] ございます - To be, To exist (Polite)
+- [ ] でございます - To be, Polite copula
+- [ ] お〜する - I humbly do, I am obliged to do, Humble speech
+- [ ] いたす - To do (Humble), To venerably do
+- [ ] ていただけませんか - Won't you, Could you please (Humble request)
+- [ ] たら - When, From when, Just when, If
+- [x] ほかに(も)・ほか(に)は - Other, Another, Any other, Anything else, As well as, Besides, In addition
+- [ ] がひつよう - Need, Necessary
+- [ ] そんなに - So (much), That much, Like that
+- [ ] ひつようがある - [8689365909770799017] Grammar Library | Bunpro (https://bunpro.jp/grammar_points)
+- [ ] ところを見ると - Judging from, Seeing that
+- [ ] からすると・からすれば - Judging from, Considering
+- [ ] からして - Even..., Judging from, Based on
+- [ ] からといって - Just because
+- [ ] そういえば - Speaking of which, By the way, Come to think of it
+- [ ] お～願う - Please, Could you please
+- [ ] ～て頂戴 - Please do
+- [ ] とか - I heard that… something like, They said ... or something
+- [ ] 〜ようではないか - Let's do something, Why don't we
+- [ ] かのようだ - As if, Just like
+- [ ] のではないだろうか - I think ... isn't it?, It might be that..., Don't you agree?
+- [ ] て当然だ - Natural, As a matter of course
+- [ ] のも当然だ - It is only natural that, It is no wonder
+- [x] たった(の) - Only, Just, No more than
+- [ ] 恐れがある - There is a risk or fear that, Be in danger of, Possibility of
+- [ ] おそらく - Probably, Perhaps, (Most) likely, (I) fear that
+- [ ] ものか - Definitely not, Absolutely not, Impossible, Do you really think~?
+- [ ] おまけに - In addition, On top of that, What is more, To make matters worse
+- [ ] に決まっている - Surely, Bound to, Certainly, Be decided
+- [ ] ことになっている - To be expected to, To be scheduled to
+- [ ] 気 - Feel like ~, Spirit
+- [ ] げ - Seemingly, Giving appearance of, [Expresses emotions or feelings]
+- [ ] ことだから - It is exactly because
+- [ ] ものだから - Because, The reason is
+- [ ] ものですから・もので - Because, My excuse is, My explanation is
+- [ ] ものがある - Strong judgement, There is something, Feel strongly that
+- [ ] 傾向がある - Tendency, Trend, Inclination
+- [ ] ～に値する - Be worthy of, Deserving of, Amounts to
+- [ ] てしょうがない - Extremely, Very, Really, It can't be helped
+- [ ] だけましだ - At least, It's better than..., One should feel grateful for
+- [ ] 幸い・幸いなことに - Luckily, Fortunately
+- [ ] ようでは・ようじゃ - If, If it is true that
+- [ ] さすが - as one would expect, only natural, that is just like..., even
+- [x] ことは〜が - It is true...but, although, but
+- [ ] 更に - Even more or further, Again, More and more
+- [ ] 精々 - (At) most , (At) best, No more than, Barely
+- [ ] 僅かに - Only, Slightly, A little, Barely, Merely
+- [ ] 弱 - Just less than
+- [ ] 強 - Just more than
+- [ ] および - And, As well as
+- [ ] たちまち - Immediately, Quickly, Suddenly, In a moment or flash
+- [ ] いきなり - For no reason, Suddenly, All of a sudden
+- [ ] といった - Such as, Like, So much as
+- [ ] を込めて - Full of, Filled with, With ～
+
+---
+
+# 🟠 JLPT N3: Conversational Fluency
+
+- [ ] に加えて - Not only...but also, In addition, Not to mention
+- [ ] 何から何まで - Everything and anything, From A to Z, From head to toe, Everything
+- [ ] は別として - Apart from, (Setting) aside, Whether or, Except for, Save for
+- [ ] だけに - As might be expected, Because, All the more because, It's only natural
+- [ ] だけは - To do all that one can, As much or many ~ as one could
+- [ ] だけあって - Is only natural, …Being the case, Because, As might be expected
+- [ ] 何より - Be glad, Be relieved, Most, Best, Above all else, More than anything
+- [ ] 何といっても - By any account, All the same, No doubt
+- [ ] か何か - Or something, Or something like that
+- [ ] てならない - Very, Extremely, Can't help but do
+- [ ] のみ - Only (formal)
+- [ ] のみならず - Not only...but, Not just...but, What is more
+- [ ] それなのに - And yet, Despite this
+- [ ] いわゆる - What is called, So-called, Generally known
+- [ ] にすぎない - No more than, Just, Merely
+- [x] も～ば～も - …And…, Both ... and ..., ... And ... as well
+- [ ] でしかない - Merely, Nothing but, No more than
+- [ ] てたまらない - Can't help but want to, Very, Extremely
+- [ ] にせよ・にしろ - Even if, Even though, No matter, Whether… or
+- [ ] 何しろ - No wonder, After all, In fact, Because, At any rate
+- [ ] にしろ～にしろ - Whether… or
+- [ ] はともかく - Setting aside, Apart from
+- [ ] ならともかく - If it's (A), sure, but (B), Putting aside (A), (B)
+- [ ] やら～やら - Whether or, Things like, And … so on
+- [ ] しかしながら - However, Nevertheless, But
+- [ ] ことにはならない - Just because… doesn't mean…
+- [ ] だけのことはある - No wonder, Not surprising that, As expected
+- [ ] てはならない - Must not, Cannot, Should not
+- [ ] てはいられない - Can't afford to, Unable to
+- [x] 陸に～ない - Not well or properly, Not much or enough, Barely, Hardly
+- [ ] しかも - Moreover, Furthermore
+- [ ] てでも - Even if I have to, By any or all means, No matter what
+- [ ] とも - Even if, No matter
+- [ ] ないわけにはいかない - Can't not, No way to avoid
+- [ ] というわけではない - It is not that, It doesn't mean that, It is not always the case
+- [ ] のももっともだ - May well, Have or has good reason for, No wonder, … Is only natural
+- [ ] たって - Even if, Even though, No matter how
+- [ ] に至るまで - (Everything) from...to..., From…up until..., Starting with...ending with...
+- [ ] たところで - Even if ~ cannot or will not, Even though ~ not
+- [ ] 如く・如き・如し - Like, Similar to, As if, The same as
+- [ ] に足る - To be worthy of, To be enough, To be sufficient
+- [ ] 極まりない・極まる - Extreme, Extremely
+- [ ] といえども - Even (if), Although, Even though
+- [ ] を以て - By means of, With, By, Via, In view of
+- [ ] きらいがある - Have a tendency to, Tend to, Be slightly~
+- [ ] ならまだしも - A is fine...but B is not, If it's ~ then it is ok...but ~ is not, It's different when...but, It's not so bad when...but
+- [ ] までもない - There is no need to, Do not have to, It is not necessary to, Needless to
+- [ ] ともなると・にもなると - When, If, Once, As
+- [ ] をいいことに - To take advantage of
+- [ ] 如何 - Depending on
+- [ ] ～るまでだ - Just, Merely, Simply, Only
+- [ ] にあって - At, In the (place or situation), Under ~ conditions or circumstances, During, Suited to
+- [ ] を余儀なくされる - To be forced to do something
+- [ ] とは - That..., (Surprised) that..., (Never expected) that..., (Shocked) that...
+- [ ] じゃあるまいし - You are not ~ so..., it isn't ~ so...
+- [ ] てからというもの - After, Since, Ever since then
+- [ ] かたわら - While, Besides, In addition to
+- [ ] を皮切りに - Beginning of, Starting with
+- [ ] に至っては - When it comes to, As for, In particular, What is worse or more
+- [x] なり - As soon as, The moment, When
+- [ ] ともなく・ともなしに - Absentmindedly, Mindlessly, Unconsciously, Without paying attention
+- [ ] 塗れ - Stained, Covered in, Smeared, Dirty with, Soaked in
+- [ ] ようが～まいが - Even if, No matter what, Whether or not, [Emphatic], Volitional + が
+- [ ] からする - About, Or more, Over, Starts at
+- [ ] にして① - At, Over, In, Only (after, when, or because)
+- [ ] ものを - But, Although, If only, I wish I had
+- [ ] であれ - Even if, Even, No matter
+- [x] をおいてほかに〜ない - No...but, Nothing else but, None other than
+- [ ] をもって - As of, With, Effective from
+- [ ] とはいえ - Though, Although (I admit that), Be that as it may, Nonetheless
+- [ ] ならでは - Unique to, Only, Impossible if not, Expected only of
+- [ ] ～たはいいが - It's all well and good but...
+- [ ] すら - Even
+- [ ] あっての - Exist only because of or due to, Owe everything to
+- [ ] ～たまでだ - Just, Merely, Simply, Only
+- [ ] を経て - [8689365909770799017] Grammar Library | Bunpro (https://bunpro.jp/grammar_points)
+- [ ] たとえば - For example
+- [ ] れる・られる (Potential) - To be able, Can (Potential)
+- [ ] んだけど・んですが - But..., And...
+- [ ] はずだ - Bound to (be), Expected to (be), Should be (able)
+- [ ] かどうか - Whether or not, If...or not
+- [ ] ないと - Must, Have to
+- [ ] はずがない - Hardly possible, Cannot be, Highly unlikely, Improbable
+- [x] しか～ない - There's only, Nothing but
+- [ ] だけでなく - Not only… but also
+- [ ] ことができる - Can, Be able to
+- [ ] かい - Question marker
+- [ ] もし - If (For emphasis)
+- [x] し～し - し (Reasons)
+- [ ] でできる・からできる - Made of, Made from, Produced from, Come from
+- [ ] ながら - While ~ing, During, As
+- [ ] たところだ - Just finished doing, Was just doing
+- [ ] ているところだ - In the process of doing ~ right now/at this moment
+- [x] と～と、どちらが - Between ~ which one
+- [ ] ようにする - To try to, To make sure to, To endeavor to
+- [ ] なければいけない - Must do, Have to do
+- [ ] なければならない - Must do, Have to do
+- [ ] つづける - To continue
+- [ ] ようにいう - To tell, request, or order to do (in such a way)
+- [ ] よていだ - Plan to, Intend to
+- [ ] ようにいのる - Pray that/for, Hope that/for, Keep fingers crossed that
+- [ ] たばかり - Just did, Something just happened
+- [ ] 化する - -ification, -ization, To make something, To change, To become, Transform into
+- [ ] 命令形 - (Verb)!, Do (something)!
+- [ ] ように - So that, In order to, In such a way that
+- [ ] かしら - I wonder
+- [ ] らしい ② - typical of, -ish・like, appropriate for, becoming of, befitting
+- [ ] って感じ - Kind of thing, Kind of vibe, Kind of feeling
+- [ ] にみえる - To look, To seem, To appear
+- [ ] とみえる - It seems that, It can be deduced, One can conclude that
+- [ ] 風 - -style, Way, Fashion
+- [ ] がみられる - Can see, Can be seen, Can observe, Can be observed, Be evident, Chance to see something
+- [ ] にきがつく - To notice (that), To realize (that)
+- [ ] 〜でも 〜でも - Whether ~ or, Neither ~ or
+- [ ] それに - And, Besides, Moreover, In addition
+- [ ] それで - Because of that, So?, And then?, Therefore, With that
+- [x] Question-phrase + か - (Question-Phrase) + か
+- [ ] それでも - But still, And yet, Even so, Nevertheless
+- [ ] たらどう - Why don't you...?, What if you did...?
+- [ ] とかんがえられている - Is considered, Is thought of as
+- [ ] とされている - To be considered, To be deemed, Be regarded as, Be accepted as, To be said, To be accredited with
+- [ ] といわれている - It is said that, Is known as
+- [ ] ばよかった - Should have, I wish, It would have been better to
+- [ ] ばいい - Can, Should, It'd be good if
+- [ ] たらいい・といい - It would be nice if, It would be good if, Should, I hope
+- [ ] 中 - During, While, Throughout, In the process of
+- [ ] の間に - While, During, Between, Period
+- [ ] うちに - While, During
+- [ ] ないうちに - Before it becomes, Before ~ occurs, Without
+- [ ] べき - Must, Should , Ought to
+- [ ] べきではない - Should not, Must not , Ought not to
+- [ ] なかなか - Very, Quite, Considerably
+- [ ] あまり - So much...that
+- [x] なかなか～ない - Not really, Hardly, Not easily or readily, By no means, Far from
+- [ ] によると・によれば - According to
+- [ ] によって・による - By means of, According to, Depending on, Because of, Due to
+- [x] 全く～ない - Not~at all
+- [ ] ことだ - Should, Ought
+- [ ] そうだ - I heard that, It is said that
+- [ ] すると - Having done..., If...is done..., (And/just) then, Thereupon, If so
+- [ ] そうすると - Having done that..., If that is done..., (And/just) then, Thereupon, If so
+- [ ] のはXの方だ - It is...that..., It is...who..., ...is the one that..., ...is the one who...
+- [ ] Noun＋型 - (Noun) + がた
+- [ ] てごらん - (Please) try to, (Please) look
+- [ ] させてもらう - To have the honor of doing, To take the liberty of doing, To do (polite, formal)
+- [x] Particle + の - (Particle) + の
+- [ ] である - Formal or literary だ, Authoritative, Copula
+- [ ] ところが - Even so, However, Even though, But
+- [ ] ところで - By the way, Incidentally
+- [ ] ほど - The more, About, To the extent that, So much… that
+- [x] ば〜ほど - The more…the more
+- [x] ほど～ない - Is not as…as, Isn't... like..., Not to the extent of...
+- [ ] では・それでは・じゃあ - If so, Well (then), In that case
+- [x] ため(に) - For, For the sake of, In order to
+- [ ] ために - Due to, Because of, As a result of
+- [ ] という - Called, Named, Known as, As much as
+- [ ] ということだ - I heard that, Rumor has it that, It is said that, It means that
+- [ ] というのは - ~ Known as ~ is, ~ Called ~ is, ~ Means ~, Because
+- [ ] 的 - ~ly・~like・~al, Typical
+- [ ] もの・もん - Because, Cause
+- [ ] ものだ - Supposed to, Should, That's the way it is
+- [ ] 最中に - In the middle of
+- [ ] 上で - After, Upon
+- [ ] おかげで - Thanks to, Because of
+- [ ] にもとづいて - Based on, In accordance with
+- [x] なぜなら〜から - Because, The reason is, That is because
+- [ ] こそ - For sure, For certain, Even more so, Underlined or bolded text
+- [ ] からこそ - Emphasized because, Precisely because
+- [ ] ばかり - Just, Only, Nothing but
+- [ ] ばかりだ - (Only) continue to, Keep on -ing, More and more
+- [ ] ばかりに - Simply because, Only because, Just because, Simply on account of
+- [x] ことがある - Something is possible, Sometimes, Occasionally, There are times when
+- [ ] ことにする - To decide on, Have decided to
+- [ ] ことなの - (A) is (Description of A), (A) means that (Description of A)
+- [ ] ことになる - It will end up being, It is the result of, It has been decided that
+- [x] ～は～で有名 - Is famous for
+- [ ] ことはない - There is no need to, Never happens
+- [ ] ～と言っても - Although ~ might say that ~
+- [ ] といえば - Speaking of, If it were the case that
+- [ ] 合う - To do for one another, Mutually, With
+- [ ] に合わせて・に合った - In accordance with, Matching, Fitting, Suitable for, Adjust or tune to
+- [ ] について - Concerning, About, Regarding
+- [x] ～(の)姿 - Figure, Shape, Appearance, Looks, Wearing, Dressed in, Presence
+- [ ] と言える - Would or could say that..., Can probably say that..., Fair to say that...
+- [ ] ちゃんと・きちんと - Properly, Neatly, Orderly, Sufficiently, Decently
+- [x] そのため(に) - For that reason, Because of that, To that end
+- [ ] その結果 - As a result
+- [ ] に比べて - Compared to, When compared to
+- [x] どんなに〜ても - No matter how
+- [ ] いくら〜でも - No matter how (much)
+- [ ] 〜かは〜によって違う - Depends on, Changes depending on, Differ depending on
+- [ ] かなり - Quite, Considerably, Pretty, Fairly
+- [ ] あまりに - So much...that, (Way) too...
+- [ ] わけだ - For that reason, No wonder, As you'd expect, Naturally, Thus, This is why
+- [ ] わけではない - [8689365909770799017] Grammar Library | Bunpro (https://bunpro.jp/grammar_points)
+- [ ] なりに - In one's own way, Of someone's own, Do one's best in one's own way, As much as one can
+- [ ] れる・られる + ままに - Do as (one is told or ordered…), In accordance with, In compliance with, Just like
+- [ ] たる - To be (in a position of), As a, For
+- [x] なら〜で - If ~ should, Before ~ should
+- [ ] をものともせず - Making nothing of, Ignoring, In defiance of, Regardless of, Disregarding
+- [ ] には当たらない - No need to/for, Cannot, Not worth it to, Not suitable
+- [ ] ものと思う - Think that, Believe that, Expect that, Have confidence that, Absolutely
+- [ ] を踏まえて - Based on, Considering, Keeping in mind, Taking into account, Therefore
+- [ ] ゆえに - Because, The reason is, Due to, Therefore, So
+- [ ] にとどまらず - Not limited to, Not only...but also, Not stopping at
+- [ ] と思いきや - Thought...but, When...thought that...but, Despite having thought...
+- [ ] どうにも - Cannot, There is no way one can, Nothing one can do, Cannot possibly not by any means, Cannot do no matter how hard one tries, Nothing will come out, It
+- [ ] ことだし - (And) so, Because, Since
+- [ ] がん～ - Totally, Seriously, Completely, Furiously, Majorly
+- [ ] か否か - Whether or not
+- [x] たら〜で - Even if, If
+- [ ] べくして - As expected, Meant to, Supposed to, Destined to, Sure to
+- [x] まま(に) - ままに (As Desired)
+- [ ] かれ〜かれ - Or, Either or
+- [x] 〜に〜ない - Cannot even...if wants, Would like to...but cannot, Wants to...but cannot
+- [x] なくして(は) - Without, If not for
+- [ ] のなんのって - So much that, Extremely, Very
+- [ ] にかかっている - To depend on
+- [ ] てやまない - Never cease to, Always, Sincerely, Greatly, From the bottom of one's heart
+
+---
+
+# 🔴 JLPT N2: Advanced Reading & Professional Japanese
+
+- [ ] ぐらいなら - Would rather...than, Rather than, Better off
+- [ ] ってば・ったら - I said...!, I told you...!, !
+- [ ] ずとも - Even if not, Without, Don't have to
+- [ ] とあって - Since...(it is no wonder that), Because...(it is no wonder that), Due to...(it is no wonder that)
+- [ ] でもなんでもない - Not at all, By no means, Definitely not, Nothing like that, Not really
+- [ ] ぐるみで - Whole, -wide, Across the, Entire, All of, With … altogether
+- [ ] そばから - As soon as, Right after, Even if … still
+- [ ] 訳あり(訳あって) - ～ with reasons, Due to reasons, Defective, Problematic, Unique
+- [ ] に至って・に至り - When it came to, Only when, Only after, Go as far as
+- [ ] だに + しない - Not even, Not at all, Never could have
+- [ ] がてら - On the occasion of, While … as well, While … (one is) at it, During, Along the way
+- [x] んがため(に) - In order to, To, For the purpose of
+- [ ] いかん〜ず - Regardless of (whatever … is), Irrespective of (whatever … is)
+- [x] にも～ない - Cannot... even if one wants or tries, Would like but cannot, Wants or tries but cannot
+- [x] い-Adj[く] + もなんともない - Not... or anything, Not at all, Not, By no means, Definitely not, Nothing like that
+- [ ] Verb + だに - (Verb) + だに
+- [x] ～なり～なり - Or, Either or
+- [ ] ないでもない - Kind of, Might, Slightly, It’s not (impossible) that, Somewhat, In some respects
+- [ ] もさることながら - It is a fact that, But, Even more than, It goes without saying, Not only but also,
+- [ ] ものと思っていた - Was under the impression that, (Always) the thought used to think
+- [ ] でなくてなんだろう - If … is not … then what is?
+- [ ] はさておき・はさておいて - (Leaving or putting) aside, Apart
+- [ ] 折には - When, Occasion, Opportunity, Time
+- [x] とばかり（に） - As if (to say), Seeming that
+- [ ] わ〜わ - ~and ~and, Keep ~ing, One after another, So much, So many, One after the other
+- [ ] なりとも - Even (a little), At least
+- [ ] に至っても - Even when
+- [ ] を兼ねて - And also, Also (partly) to, Also (partly) for (the purpose of), At the same time, To double as, When … also, While … as well, And as
+- [x] Verb[ない]もの(だろう)か - (Why) can’t, Isn’t there, Wish that, If only
+- [x] Verb[て] + みせる - I will definitely, I will certainly, Just watch, Whatever it takes, I swear, for sure
+- [ ] 相まって - Combined with, Coupled with, Together with
+- [ ] に足りない - To not be worthy, To not be enough, To not be sufficient, To lack
+- [ ] べからず - Do not, Must not, Should not, Cannot (べからざる)
+- [ ] んばかりに - As if, As if it were about to, About to
+- [ ] に則って・に則り - According to, In accordance with, Based on, In line with
+- [ ] Adj限りだ - (Adjective) + かぎりだ
+- [ ] はおろか - Let alone, Much less, Needless to say, Not to mention, Not only but also
+- [ ] めく・めいた - Like, To show signs of, To have the appearance of, To come to a (state) similar to, Somewhat, An air of, Feels almost like
+- [ ] といわず - Not only A or B but every-; A, B and every-; Not only A or B but all over; A, B both, whether A or B
+- [ ] にもほどがある - There is a limit to, You are too ..., How …!, How … one can be!
+- [ ] にもまして - Even -er than, Even more than, More than anything, More than anybody, More than ever
+- [ ] まくる - Like crazy, Keep doing (without a second thought), Nothing but, On and on, Do … all around, To do a lot of, One after another, All over, Keep, Everything,
+- [x] わ〜わ（で） - And...so, And...because, Since
+- [ ] どうにか - Somehow (or other)
+- [ ] や否や - As soon as, No sooner than, The minute
+- [ ] 次第です - Because the reason is, Therefore, The present situation is like this, This is how (it is), Those are the circumstances, This is why
+- [ ] というところ - I would say (about), I guess (about), It could be said that, About, At best
+- [x] １～たりとも～ない - Not even one, Not a single, No (at all)
+- [ ] ったらない・といったらない - Cannot tell, describe, say or express how, Words cannot express, Too … for words, Extremely
+- [ ] に照らして・に照らすと - In light of, Based on, According to, Referencing, Comparing against, In view of
+- [ ] とあれば - (Emphatic) if, If it is the case that, As (you wish)
+- [ ] さぞ - You must be very, How … you must be, I dare to say, I am sure or certain that you must be very
+- [ ] ときたら - When it comes to, That or this … of mine, That or this darn …, That or this blasted …
+- [ ] びる - -like, Looking, Feeling, With an air of, To become
+- [ ] にしたところで - Even, Even for, Even from the perspective of, Even in the case of
+- [ ] ～ばこそ - Precisely because, Only because, Because, Due to, Only if
+- [ ] ても差し支えない - May, Is it a bother if, Do you mind if, Is it a problem if
+- [ ] には及ばない① - There is no need to, It is fine if you don’t, Unnecessary
+- [ ] に即して - In line with, Based on, In accordance with
+- [ ] ないまでも - May not … but (at least), Even though not, Even if not
+- [ ] をよそに - Ignoring, Disregarding, Despite
+- [ ] に限ったことではない - Not limited to, Not restricted to, Not only
+- [ ] とは比べものにならない - Nothing compared to, Cannot be compared to, Much more, Way better, Above comparison (beyond comparison), Far greater than
+- [ ] を顧みず - Without regard for, Ignoring, Without concern for
+- [ ] まじき - Unbecoming of, Unworthy of, Not proper for, Should not, Must not, Cannot
+- [ ] の至り - Utmost, Height of, Extreme, Heartiest, Such a, Very, really, Completely, Deeply
+- [ ] に恥じない - Lives up to, Truly to …’s name, Worthy of, Not dishonor, Not putting to shame, Measure to
+- [ ] ずじまい - Ended up not, Did not (in the end), Never did
+- [ ] に言わせれば・に言わせると・に言わせたら - If you ask, In … opinion, According to
+- [ ] ったら・といったら - Cannot tell, describe, say, express or find words for how, Words cannot express, Too … for words, Extremely
+- [ ] こととて - Due to, Since, On account of, Because
+- [ ] ずくめ - Completely, Entirely, All in, Nothing but, A real streak of, Without exception, Jet
+- [ ] には及ばない② - To be no match (for), To not compare (with), To fall short (of), To not reach, Cannot win with, To be out of reach (for), To not be on par (with)
+- [ ] とは言うものの - Although, But, Although I say, Although it is said, Having said that
+- [ ] が早いか - As soon as, No sooner than, The instant that, No sooner had
+- [ ] に難くない - Not hard to, Not difficult to, Easy to, Is obvious that
+- [ ] ならいざ知らず - Don’t know about it, Maybe it would or might be possible for
+- [ ] を禁じ得ない - Cannot help feeling, Cannot but, Cannot hold back
+- [ ] にかこつけて - [8689365909770799017] Grammar Library | Bunpro (https://bunpro.jp/grammar_points)
+- [ ] せめて - At least
+- [ ] どうやら - Apparently, Looks Like, Seems like
+- [ ] なにやら - Something (or other), Some kind of
+- [ ] よりほかない - To have no choice but, No other way than, Have to
+- [ ] 確かに - Surely, Certainly
+- [ ] 一応 ① - Just in case, Just to be sure
+- [ ] 一応 ② - more or less, for the time being, tentatively, roughly
+- [ ] に相違ない - Without a doubt, Certainly, Surely, Not mistaken
+- [ ] 万が一 - Just in case, In the worst-case scenario, In the unlikely event, By any chance
+- [ ] ようがない・ようもない - There's no way to, It's impossible to
+- [ ] にほかならない - Nothing but, None other than, Simply
+- [ ] っこない - There is no chance of, There is no way of, Impossible
+- [ ] それなら - Then, If that's the case
+- [ ] ものなら① - If, If one could, If something would be possible
+- [x] ～を～に任せる - Leave 〜 up to, Entrust 〜 to
+- [ ] 活かす - To make use of (something), To take full advantage of, To capitalize on, To leverage (skills), Bring out (the quality of)
+- [ ] おおよそ - Approximately, Roughly, About, Outline, Gist
+- [ ] まい - Won't, Intend not to, Probably not
+- [ ] 上 - From the standpoint of
+- [ ] 上に - As well, Besides, In addition to
+- [ ] 以上 ② - Since, Now that, As long as, If
+- [ ] 以上に - More than, No less than, Even more
+- [ ] 途中に・途中で - On the way, Partway, In the middle of
+- [ ] 中を - In, On, Into, Inside of
+- [ ] を中心に - Focused on, Centered on or around, Mainly, Most notably
+- [ ] その上 - Besides, In addition, Furthermore
+- [ ] 上は - Once, Since, Now that, As long as
+- [ ] の下で - Under, Under the supervision of, On the basis of
+- [x] 後(の) Noun - あとの + (Noun)
+- [ ] 手前 - Before, In front of, From one's standpoint or side
+- [ ] を巡って - Concerning, In regard to, About, (Split) over
+- [ ] にわたって - Across, Throughout, Extends, Over (a period of time or range)
+- [ ] に沿って - Along, In accordance with, In line with
+- [ ] た末・の末 - After, As a conclusion of
+- [ ] にしたがって - As, Following, As then, According to, In accordance with
+- [ ] に伴って・に伴い - As, Due, Along with, Hand-in-hand with, Resulted in, Be consequent upon
+- [ ] につき - Due to, On account of, Each or every
+- [ ] につけ - Whenever, Every time something happens
+- [ ] にかかわる - To relate to, To have to do with, Concerning, Depends on
+- [ ] に向かって・に向けて - Towards, To face, To head to
+- [ ] が気になる - To be interested in, To be concerned about
+- [ ] に気をつける - Take care, Be careful, Pay attention, Make sure, Watch out
+- [ ] も構わず - Without worrying about
+- [ ] かねる - Cannot, Be unable to, Hard to, Hesitant to
+- [ ] かねない - Might, Could be, Capable of, Possible
+- [ ] を除いて - Except, With the exception of, Unless
+- [ ] にかかわらず - Regardless of, Whether or, No matter, With or without
+- [ ] にもかかわらず - Despite, In spite of, Regardless, Nevertheless
+- [ ] に限って - Particularly when, Those who, Only when
+- [ ] に限らず - Not just, Not only… but also
+- [ ] なお① - Still, Even, Yet
+- [ ] なお② - In addition, Incidentally, Furthermore, Moreover
+- [ ] 限り - As long as, While… is the case, Limited to
+- [ ] 次第だ・次第で - Depending on, So
+- [ ] 次第に - Gradually
+- [ ] ～てこそ - Only if, Because, By, Unless, Until
+- [ ] を問わず - Regardless of, Whether or not, No matter, With or without
+- [ ] よりしかたがない - There is no choice but, Can't be helped, Inevitable
+- [ ] に越したことはない - There is nothing better than, It is the best, Would be the best
+- [ ] 要するに - To sum up, In summary, In short
+- [ ] てからでないと - (Not) unless ~ cannot, (Not) until ~ cannot
+- [ ] なくはない - It's not that…, Kind of, might, Slightly, Somewhat, In some respects
+- [x] ないことには～ない - Unless you do something
+- [ ] ないではいられない - Cannot help doing something, Cannot resist doing something
+- [ ] ねばならない - Must, Have to, Should
+- [ ] たまえ - (Please) do!, Ask to, Beg to, (Order somebody to do something)
+- [x] ～のうち(で) - Of the, Among(st)
+- [ ] つつ - While, And
+- [x] つつ(も) - Even while ~ing, Even though ~ing, Despite ~ing, Although ~ing
+- [ ] に際して - On the occasion of, At the time of
+- [ ] 際に - When, At the time of, In case of, On the occasion of
+- [ ] にあたり・にあたって - When, When doing something, On the occasion, At the time
+- [ ] を契機に - Lead to, As a good opportunity to, As a result of, As a trigger
+- [ ] つつある - -ing, Be -ing
+- [ ] ～ところに・～ところへ - At the time, When, While, Timing
+- [x] か〜ないかのうちに - Right after, As soon as, Just when, Barely
+- [ ] がけに - On the way to, As you go
+- [ ] ていては - If one keeps doing something, When, If something is...
+- [ ] ところだった ② - Was just about to do something, Was in the middle of...
+- [ ] どころではない - This is not the time for…, Far from, Out of the question
+- [ ] ぶりに - For the first time in, Haven't done for some time
+- [x] ては - If, With, Since, Because
+- [x] ては〜ては - Repeating action, If, Since
+- [ ] も又 - Too, Also (with more emphasis than も alone), Again
+- [ ] 結果・の結果 - As a result of
+- [ ] 以来 - Since, Henceforth
+- [ ] に先立ち - Before, Prior to, In preference over
+- [ ] はたして - Wonder if ~ (really)?, Wonder how ~ (actually)?, Sure enough, As expected
+- [ ] 甲斐がある - To be (not) worth, To (not) pay off
+- [ ] やがて - Before long, All too soon, In the end, Eventually
+- [ ] したがって - Therefore, Thus, As a result
+- [ ] あげく - After, In the end, After all, Eventually
+- [ ] きっかけ - Lead to, Because of, As a start or trigger of, An opportunity
+- [ ] にかけては - When it comes to, Regarding, Concerning
+- [ ] とっくに - Already, A long time ago, Long ago
+- [ ] 未だに - Still, Not yet, Even now
+- [ ] をもとに - Based on, From, According to
+- [ ] からには - As long as, Since, Given
+- [ ] いつの間にか - Suddenly, Unnoticed, Without noticing, Too soon
+- [ ] 一旦 - Once …, If … for a short time, Temporarily (stop), For now or the time being
+- [ ] はもとより - Not only... but also, Let alone, Of course
+- [ ] そうにない - Unlikely to, Showing no signs of
+- [ ] に反して - Go against, Contrary to
+- [ ] 逆に - On the contrary
+- [ ] 反面 - While, On the other hand, Although, However, On the flip side
+- [ ] 抜く - All~, Completely, See through, Overcome, To the bitter end
+- [ ] 抜きで - Without, Unless
+- [ ] いよいよ - At last, Finally, More and more
+- [ ] ずに済む - Get by without doing something, To get away with
+- [ ] に応じて - Depending or based on, According to, In response to, Suitable for or to
+- [ ] を通じて・を通して - Through, Via, Throughout
+- [ ] に応えて - In response to, Meet
+- [ ] それとも - Or, Or else, Rather
+- [ ] にしたら - From the point of view of
+- [ ] にしても～にしても - Regardless of whether
+- [ ] としては - As a, For a, As for
+- [ ] としても - Even if (we assume), Assuming, Also as
+- [ ] それにしても - Nevertheless, Even so
+- [ ] ぬ - Classical negative, Classical verb [ない]
+- [ ] しかない - Have no choice but, Only, Just
+- [ ] てもかまわない - It doesn't matter if, I don't mind
+
+---
+
+# 🟣 JLPT N1: Literary, Formal, & Academic
+
+- [x] ～ても～なくても - Whether ~ or not
+- [ ] んじゃない - Don't, Mustn't, Shouldn't have
+- [ ] わけがない - There is no way, There is no reason, It is impossible, Cannot be
+- [ ] としたら・とすれば・とすると - If it were the case that, Assuming that...
+- [ ] として - As (i.e. in the role of), For
+- [ ] にしては - (Even) considering, (Even) for
+- [ ] にしても - Even though, Even if, Even when, Also
+- [ ] ～というのは事実だ - It is a fact that ~, There is no doubt that
+- [ ] に取って - To, For, Concerning
+- [ ] ことから - From the fact that
+- [ ] というより - ...is more of a... than a..., Rather than saying that...
+- [ ] はもちろん - Not only but also, Let alone, Not to mention, Of course
+- [ ] をはじめ - Not only...but also..., Starting with
+- [ ] て初めて - For the first time, Not until, Only after, Only when, Only because
+- [ ] さえ - Even
+- [x] さえ〜ば - If only…then, As long as..., Provided..., Only thing ... needs for ... is ...
+- [ ] たものだ - Used to
+- [ ] さて - Well, Well then
+- [ ] むしろ - Rather, Instead, Over
+- [ ] つまり - In short, To sum up, In other words
+- [ ] 即ち - In other words, That is, Namely
+- [ ] 却って - All the more, On the contrary, Conversely
+- [ ] まるで…ようだ - It is entirely as if, It is just as though
+- [ ] ような気がする - Have a feeling that
+- [x] とても～ない - Not ~ at all, Cannot ~ at all
+- [x] 別に〜ない - Not really, Not particularly, It's not like...
+- [ ] ばかりでなく - Not only…but also, As well as
+- [ ] ではなくて・じゃなくて - Not A but B, Conjunctive
+- [x] だけでなく(て)～も - Not only ~ but ~ also, Not just ~ but ~ also
+- [ ] だけしか - To emphasize '~only', Nothing but
+- [ ] は言うまでもない ① - It goes without saying (that), (It is) needless to say, I don't need to remind you
+- [x] 決して〜ない - Never, By no means
+- [ ] わけにはいかない - Cannot afford to, No way, Impossible to do
+- [ ] 〜ようとしない - Not willing to, Not make an effort to, To not attempt or try to, Volitional + としない
+- [ ] もしかしたら - Perhaps, Maybe, Possibly
+- [x] たとえ〜ても - Even if…is the case, Supposing that
+- [ ] ことに - Extremely, Especially, To my ...
+- [ ] ことか - How…, What..., God knows...
+- [ ] ～かというと ① - Why? Well..., Why? Because..., If you ask me why..., The reason why is..., It is because...
+- [ ] ～かというと ② - If you ask me..., If I had to say, If I were to say, If I were to choose one, I'd rather
+- [ ] で言うと - In, Of, According to
+- [ ] ～ずつ - One at a time, Per, Each, Gradually
+- [ ] ずっと ② - By far, Way, Far...er, Far...more
+- [ ] だらけ - Completely covered in, Full of
+- [ ] もっとも - Although, But, However, For all that, Provided that
+- [ ] 再び - Again, Once more, A second time
+- [ ] み - ~ness, Used to indicate conditions or nature
+- [ ] と同じくらい - About the same as, About as, No less
+- [ ] と同じで・と違って - Like, Similar to, Unlike, Dissimilar to
+- [ ] と並んで - In line with, Comparable with, Along with, Just like, As … as
+- [ ] に違いない - There is no doubt that, I'm sure
+- [ ] 当たり - Per~, A~, Apiece, Each
+- [ ] に当たる - Correspond to, Amounts to, Equals to, Is appropriate
+- [ ] に限る - Nothing better than, There's nothing like, Limited to
+- [ ] とは限らない - Not necessarily so, Is not always true, There is no guarantee that
+- [x] めったに〜ない - Hardly, Rarely, Seldom
+- [ ] 割に - Although, Despite, Rather...for, Unexpectedly, Comparatively, Considering
+- [ ] Verb[volitional]とする - Try to, Attempt to, To be about to
+- [ ] Verb[volitional] + としたが - Tried to ~ but ~, Was about to ~ but ~, Was going to ~ but ~
+- [ ] 言うまでもない ② - It goes without saying, It is needless to say, Of course, Obviously
+- [ ] そうもない - Very unlikely to, Does not seem that, Does not appear that
+- [ ] ないことはない - Is not impossible, It doesn't mean that it isn't
+- [ ] なんか・なんて - Such as, Things like, Emphasis
+- [x] 又〜も - Moreover, Additionally, And also, In addition, Furthermore, Or
+- [ ] ついでに - While you are at it, On the occasion
+- [ ] と共に - Together with, At the same time, As well as
+- [ ] につれて - As…then, In proportion to, (Along) with
+- [ ] 直ちに - At once, Immediately, As soon as
+- [ ] たとたんに - The instant or moment, As soon as, Just as
+- [ ] おきに - Repeated at intervals, Every other, Every, At intervals of
+- [ ] たびに - Each time, Every time, Whenever
+- [ ] あるいは - Or, Possibly, Maybe, Perhaps, Or possibly
+- [ ] ながらも - But, Even while, Even though, Despite, Although
+- [ ] 第一 - Start, First (point), Foremost, To begin with
+- [ ] ますます - Increasingly, More and more, Decreasingly, Less and less, Keep -ing
+- [ ] 一方だ - More and more, Continue to, Keep on, -er and -er
+- [ ] 一方で - On the other hand, At the same time, While
+- [ ] 遂に - Finally, At last
+- [ ] すでに - Already, Too late
+- [ ] ずに - Without doing
+- [ ] ずにはいられない - Cannot help doing something, Cannot resist doing something
+- [ ] なし - Without, No
+- [ ] あり - Possibility, To have, With
+- [ ] 考えられない - Unthinkable, Inconceivable, Unimaginable, Cannot think
+- [ ] 必ずしも - Not always, Not entirely, Not necessarily
+- [ ] 連用形 - Formal Conjunctive
+- [ ] 向き - Suitable for, Facing
+- [ ] 向け - Intended for, Aimed at
+- [ ] 上がる・上げる - Something is finished, To finish something, Something has come to an end, To do something completely, To do something through
+- [ ] 切る - To do something completely to the end, Utterly, Resolutely
+- [ ] 切れない - Being unable to finish or complete
+- [ ] きり - Only, Just, Since
+- [ ] かけ - Half-, Not yet finished, About to, Begin to
+- [ ] にかけて - Over (a period), From ~ until, Through
+- [ ] たて - Freshly ~ed, Just ~ed
+- [ ] 込む ① - To go into, To put into
+- [ ] 込む ② - Remain, To do thoroughly, Deeply, Intensely
+- [ ] ふりをする - To pretend, To act as if
+- [ ] できれば・できたら - If possible
+- [ ] でよければ - If it is alright, If you don't mind, If you would like, If possible
+- [ ] 次第 - As soon as
+- [ ] とおり - In that way, Exactly, Precisely, Just as
+- [ ] でもある - Be also, It also is
+- [ ] どうしても - Regardless of, No matter what
+- [ ] もしも～なら・もしも～でも - If, Supposing
+- [ ] 同士 - Fellow, With each other, Mutually, Between, Among, Together, With
+- [ ] がたい - Hard to, Difficult to
+- [ ] まさか - I never dreamed, Never, No way, Don't tell me, You don't say
+- [ ] 前者は・後者は - The former ~ the latter, The first ~ the second
+- [ ] つい - Accidentally, Unconsciously, Against one's better judgement
+- [ ] せいで - Because of, Due to, Blame
+- [ ] くせに - Even though, And yet, Despite
+- [ ] がち - Apt to do, Tend to do, Prone to do
+- [ ] ぎみ - Looking, Feeling a little, Touch of, Tending to, Slightly
+- [ ] っぽい - -ish, -like, Characteristic of, Typical of, Tendency to
+- [ ] っぱなし - Leaving something in a certain state, Left as is, Keep on -ing
+- [ ] わざわざ - Expressly, Especially, Go out of one's way, Take the trouble to
+- [ ] ながらに - While being, Born (with), Traditional (old-fashioned, as it was long ago), As always, While crying or in tears, (Burned) alive
+- [x] たなり・なり - While... ~ing, Remaining, Not or ever since, Keep or leave
+- [ ] の極み - Ultimate, Extreme, Utter, Epitome, Peak
+- [ ] にしてみれば - For (A), In the case of (A), From (A)'s point of view, In the eyes of (A)
+- [ ] だの - Things like, And so on, Or something, And whatnot
+- [ ] あくまでも - To the (bitter) end, Stubbornly, Persistently
+- [ ] べく - For the purpose of, In order to, To ensure
+- [ ] ところを - When, While, In spite of (the circumstances), Regardless of (the circumstances)
+- [ ] からある - As much as, As many as, At least
+- [ ] にして② - To be ~ and ~, To be ~ as well as ~, Both ~ and ~
+- [x] つ〜つ - つ (Conjunctive)
+- [x] 飽くまで(も) - Just, Only, Merely, Strictly
+- [ ] であれ〜であれ - Whether or, Or, No matter which, In either case
+- [ ] を境に - After (that moment), From (that time)
+- [ ] たら最後 - Once, Now that, As soon as
+- [ ] いかなる - What kind of, No matter what kind of, No … (with a negative verb), Any... (with a negative verb)
+- [ ] 一体 - (What) the heck?, (Who) in the world?, (Where) on earth?, (How many) f*ing...
+- [ ] 折角 - With trouble, At great pains, Take the trouble, Might as well..., Rare/long-awaited occasion
+- [ ] っけ - What is…again?, Was it... that... ?, Did you say...?
+- [ ] 代わりに - Instead of, In place of, In exchange for
+- [ ] に代わって - In place of, On behalf of, To succeed
+- [ ] どころか - Far from, Anything but
+- [ ] という理由で - For (that) reason; on the grounds of (that), With the reasoning, Under the pretext of, Due to
+- [x] ～は～となっている - It is (has been), Have/has become, Happen to be, Has been established
+- [ ] 左右する - Influence, Impact, Control
+- [ ] 得る・得る - Is able to, Can, Possible
+- [ ] 〜得ない - Unable to, Cannot
+- [ ] ざるを得ない - Can't help doing, Have no choice but
+- [ ] ～ざる - To not ~, Un~
+- [x] つもりで - With the intention of doing, Instead of..., Act as if or pretend, Believing that..., Thinking that...
+- [ ] どうせ - Anyhow, At any rate, In any case, I have no doubt that, Probably
+- [ ] と同時に - At the same time as, The instant, The moment, As well as
+- [ ] ところだった ① - Almost, Nearly, About to, On the verge of
+- [ ] だって - I heard/was said, Because, But, Even or also, Even if or even though
+- [ ] んだって - I heard that, He or She said that
+- [ ] に対して - In contrast to, While, In regard to, Whereas
+- [ ] くらい ② - To the extent that, So…that, About the only thing that...
+- [x] は～くらいです - About the only, To the extent that
+- [x] さ - Interjection - さ (Interjection)
+- [x] さ - Filler - さ (Filler)
+- [x] さ - Casual よ - さ (Casual よ)
+- [ ] それぞれ - Each, Respectively
+- [ ] そこで - Accordingly, Now, Therefore, To that end
+- [ ] ようによっては - Depending on the way, Depending on how
+- [ ] べくもない - No (doubt or hope), There is no way, It is impossible, Not a hope in hell
+- [ ] と来たら - For …(is the best), When it comes to, Concerning
+- [ ] ものとして - Assuming, Supposing, (Interpret) as, On the assumption, Regarding, Considering
+- [ ] を前提に - On the premise of
+- [ ] ずにはすまない - Won't get away without, Won't get off without, Have to, Have no choice but to, Can’t not
+- [ ] に堪えない - Cannot bear to, Cannot stand to, Too much to, Cannot go on doing, Cannot tolerate
+- [ ] 始末だ - Ends up, Finally, In the end, (Unfortunately) As a result, This is what happened, To come about, To wind up
+- [ ] ものなら② - If you were to do, If you try to, If … happens, Should there be
+- [ ] にひきかえ - In stark contrast, In comparison, On the other hand, While, In sharp contrast
+- [ ] それまでだ - If… then it is all in vain, It's done, It is useless, No point, It is a waste, That's it, It is all gone,
+- [ ] といおうか - How to put it, How shall I put it, How should I put it, Or perhaps, Or maybe, Call it … or
+- [ ] ずにはおかない - Will definitely, Will certainly, Bound to, Not fail to
+- [ ] を限りに - As of (the end of), (Starting) from, (No longer) after, By (the), Ending with
+- [ ] てはかなわない - It's unbearable when, It'd be unbearable if, I can't stand it when, I couldn’t stand it if
+- [ ] かたがた - Partly for (the purpose of), In addition to, Along with, By the way, And also to, Incidentally, While
+- [ ] ～てやる - Just wait and see, Just you wait, To do a favor, For you, Definitely, For sure
+- [ ] ただ〜のみ - Nothing but, Should, Have to, Only, All that remains,
+- [ ] ものとする - Shall, To assume, To suppose, To consider
+- [ ] との - That, To
+- [ ] 以前 - Before, Not even, Before even, Precede, Far from
+- [ ] ともあろう - Of all people, Such,
+- [x] こそすれ〜ない - And certainly not, But certainly not, But, Although, Even though
+- [ ] 並み - As, On par with, Worthy of
+- [ ] に先駆けて - First, Prior to, Pioneer, Ahead of
+- [ ] を機に - Opportunity, Occasion
+- [ ] ぞ - Strong emphasis (toward anyone), !
+- [ ] ぜ - Strong emphasis (friendly or familiar), !
+- [ ] わ - You know?, Oh?, Ever so, Oh how I ever (emphasis)
+- [x] い - So?, Well? (friendly or familiar)
+- [x] ん (Slang) - Slang abbreviation
+- [x] つ (Slang) - Called, Said that (slang abbreviation)
+- [ ] ～やがる - To have the nerve to (A), To have the gall to (A), To freaking (A)
+- [x] がいい - You should, It would be good to
+
+---
+
+# 🔵 REAL-LIFE SPOKEN CASUAL (Bunpro Slang/Dialect - Extra)
+
+- [ ] かろう - Probably, Right?
+- [ ] やや - A little bit, Marginally, Slightly
+- [ ] いずれも - All (positive), None (negative), Both, Whatever, Whatsoever
+- [ ] あわよくば - If luck is on my side, If the time is right, If possible, all going well
+- [ ] むず - Shall, Isn't it?, I wonder
+- [x] だ ⇒ や - To be, Am, Are, Is
+- [x] よ ⇒ で・わ - Emphasis (sentence ending particle)
+- [ ] だよね・でしょう ⇒ やん - Right?, Don't you think?
+- [ ] じゃないか ⇒ やんか - Isn't it?, Doesn't it?, Don't you?
+- [ ] のだ ⇒ ねん - Explanatory
+- [x] ね ⇒ な - Right?, Okay?, Isn't it?
+- [x] ない ⇒ へん - Not, Will not, Did not, Has not
+- [x] じゃない ⇒ ちゃう - To be not, Am not, Are not, Is not
+- [x] くない ⇒ ない - Is not
+- [x] ている ⇒ てる - Does, Is doing
+- [ ] ているの ⇒ てん - Explanatory
+- [ ] とく・たる・てまう - To do in advance, To do for, To unfortunately do
+- [ ] 命令形 ⇒ ます形 + 長音 - Do (something)! (imperative)
+- [ ] ないで ⇒ んといて - Don't (please), Please do not
+- [x] 辞書形 + な ⇒ ます形 + な - Do not, Don't (prohibitive)
+- [x] ないで・な ⇒ なさんな - (Please) do not, Do not, Don't (prohibitive)
+- [x] Verb よう・う ⇒ Verb よ・お - Will, Let's, Shall?
+- [ ] と思う ⇒ 思う - Think (that)
+- [ ] させる ⇒ さす - To make someone do something (causative)
+- [x] [い] Adjective - [く] change - い-Adjective (く Change)
+- [ ] ないといけない ⇒ なあかん - Have to, Must, Should, Have no choice but to
+- [ ] ことなく - Without ~ing
+- [ ] にて - In, At, With, Using, By
+- [ ] には - In order to, In regard to, For
+- [ ] 思うように - As one hopes, As desired, As one thought
+- [ ] かと思ったら・かと思うと - Then again, Just when I thought, No sooner than
+- [ ] ～ばと思います - I would appreciate it if, If you could, I would like to think that
+- [ ] というものでもない - There is no guarantee that…, Not necessarily
+- [ ] と考えられる - Can be considered as, Is thought to be, One can think that, It is conceivable that
+- [ ] ということは - That means, That is to say
+- [ ] ふうに - ~ way, In a way that suggests, Like ~
+- [ ] という風に - As if to say, As if to suggest that, In such a way that, Things like
+- [ ] ものの - Although, But, Even Though
+- [ ] というものだ - Speaker's impression, Criticism or conclusion
+- [ ] から見ると - From the point of view of, By the look of
+
+---
