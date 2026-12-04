@@ -1,4 +1,4 @@
-# Habits & Areas
+# Habits & Projects
 
 filters:
   and:
@@ -19,12 +19,11 @@ views:
       - due
       - recurrence
       - complete_instances
-      - area
     sort:
       - column: scheduled
         direction: ASC
   - type: tasknotesTaskList
-    name: "By area"
+    name: "By project"
     filters:
       and:
         - status != "done"
@@ -35,11 +34,10 @@ views:
       - scheduled
       - projects
       - contexts
-      - area
       - file.tags
     sort:
       - column: status
         direction: ASC
     groupBy:
-      property: area
+      property: projects
       direction: ASC

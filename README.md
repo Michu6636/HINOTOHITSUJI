@@ -5,19 +5,25 @@ Used on desktop and Android, synced through git via this repository.
 
 ## Vault structure
 
-- `Inbox/` — quick capture; triage weekly (see its index note)
-- `Projects/` — one note per project; tasks link via `+Project`
-- `Areas/` — one note per life area; tasks reference it via the `area` property
-- `Daily/` — daily notes (core plugin, template in `Templates/`)
-- `TaskNotes/` — plugin-managed: `Tasks/` (task notes), `Views/` (Bases views),
-  `Archive/` (auto-archive target)
+Title Case top-level folders; plugin-owned `TaskNotes/` keeps its name.
+
+- `Inbox/` — stray-catcher; strays graduate to Areas / Projects / Reference
+- `Journal/` — daily free-form notes (core Daily notes plugin; starts
+  2027-01-01; template in `Templates/`)
+- `Areas/` — one **folder** per life domain: index note (`#area` tag) + that
+  area's documents inside. Areas double as project notes (`+Health`)
+- `Projects/` — finite efforts; `UNMdP 2027/` holds subject folders with
+  `NN - Unit Title` material folders (PDFs + markdown transcripts)
+- `Reference/` — destination for evergreen documents (porting happens last)
+- `TaskNotes/` — plugin-managed: `Tasks/` (the single home for every task),
+  `Views/` (Bases views), `Archive/` (auto-archive target)
 - `Templates/` — note templates (daily note)
-- `Attachments/` — images & files (created on first attachment; synced)
+- `Attachments/` — stray images/files (created on first attachment; synced)
 
 Conventions: every task carries the `#task` tag; habits are **recurring tasks
-tagged `#habit`** with an `area: "[[Areas/…]]"` property (see the example in
-`TaskNotes/Tasks/Read 30 minutes.md` and the views in
-`TaskNotes/Views/habits-and-areas.base`). Details in `Areas/Areas.md`.
+tagged `#habit`**; a `cancelled` status (with auto-archive) joins the built-in
+statuses with the settings patch. Details in `Areas/Areas.md`,
+`Projects/UNMdP 2027/UNMdP 2027.md`, and each folder's index note.
 
 ## Sync architecture
 
