@@ -48,7 +48,7 @@ views:
     groupBy:
       property: projects
       direction: ASC
-  - type: table
+  - type: tasknotesTaskList
     name: Areas & Projects
     filters:
       and:
