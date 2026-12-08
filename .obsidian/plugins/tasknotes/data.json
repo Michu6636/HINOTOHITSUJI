@@ -2,7 +2,7 @@
   "vaultTimeZone": "",
   "dateDisplayFormat": "default",
   "tasksFolder": "TaskNotes/Tasks",
-  "moveArchivedTasks": true,
+  "moveArchivedTasks": false,
   "archiveFolder": "TaskNotes/Archive",
   "taskTag": "task",
   "taskIdentificationMethod": "tag",
@@ -186,7 +186,8 @@
       "excludeFromCycle": false,
       "order": 0,
       "autoArchive": false,
-      "autoArchiveDelay": 5
+      "autoArchiveDelay": 5,
+      "isSkipped": false
     },
     {
       "id": "open",
@@ -197,7 +198,8 @@
       "excludeFromCycle": false,
       "order": 1,
       "autoArchive": false,
-      "autoArchiveDelay": 5
+      "autoArchiveDelay": 5,
+      "isSkipped": false
     },
     {
       "id": "in-progress",
@@ -208,7 +210,8 @@
       "excludeFromCycle": false,
       "order": 2,
       "autoArchive": false,
-      "autoArchiveDelay": 5
+      "autoArchiveDelay": 5,
+      "isSkipped": false
     },
     {
       "id": "done",
@@ -219,19 +222,9 @@
       "excludeFromCycle": false,
       "nextStatus": "open",
       "order": 3,
-      "autoArchive": true,
-      "autoArchiveDelay": 1440
-    },
-    {
-      "id": "cancelled",
-      "value": "cancelled",
-      "label": "Cancelled",
-      "color": "#666666",
-      "isCompleted": true,
-      "excludeFromCycle": true,
-      "order": 4,
-      "autoArchive": true,
-      "autoArchiveDelay": 1440
+      "autoArchive": false,
+      "autoArchiveDelay": 5,
+      "isSkipped": false
     }
   ],
   "customPriorities": [
