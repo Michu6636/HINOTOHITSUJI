@@ -1,6 +1,6 @@
 ---
 id: 13ce6a5f-f6da-4a96-b93f-d0ef5d7032d1
-status: open
+status: to-do
 priority: high
 scheduled: 2027-01-04
 recurrence: DTSTART:20270104;FREQ=WEEKLY;BYDAY=MO,TH
