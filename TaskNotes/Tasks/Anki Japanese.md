@@ -1,6 +1,6 @@
 ---
 id: 329e3fcc-5065-4915-89bd-6314ff149e0a
-status: open
+status: to-do
 priority: normal
 scheduled: 2027-01-01
 recurrence: DTSTART:20270101;FREQ=DAILY

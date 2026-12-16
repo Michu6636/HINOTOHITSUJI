@@ -1,6 +1,6 @@
 ---
 id: fbbcbb01-8894-45d5-912c-06524f30b0fb
-status: open
+status: to-do
 priority: none
 scheduled: 2027-01-01T07:00
 recurrence: DTSTART:20270101T070000;FREQ=DAILY
