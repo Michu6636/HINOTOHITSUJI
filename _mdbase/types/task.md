@@ -23,14 +23,15 @@ schema:
         type: string
         minLength: 1
       status:
-        enum: &a1
+        enum:
           - none
-          - open
+          - to-do
           - in-progress
           - done
-        default: open
+          - cancelled
+        default: to-do
       priority:
-        enum: &a3
+        enum:
           - none
           - low
           - normal
@@ -228,8 +229,9 @@ schema:
             - status
           properties:
             status:
-              enum: &a2
+              enum:
                 - done
+                - cancelled
           not:
             required:
               - recurrence
@@ -241,7 +243,7 @@ schema:
       - dateCreated
 collection:
   read_defaults:
-    status: open
+    status: to-do
     priority: normal
     recurrence_anchor: scheduled
     occurrence_materialization: manual
@@ -343,37 +345,59 @@ implements:
         storage: filename
         filename_format: title
       status:
-        values: *a1
-        default: open
-        completed_values: *a2
+        values:
+          - none
+          - to-do
+          - in-progress
+          - done
+          - cancelled
+        default: to-do
+        completed_values:
+          - done
+          - cancelled
         skipped_values: []
         definitions:
           - value: none
             label: None
             color: "#cccccc"
+            icon: circle-dashed
             is_completed: false
             is_skipped: false
             order: 0
-          - value: open
-            label: Open
+          - value: to-do
+            label: To do
             color: "#808080"
+            icon: circle
             is_completed: false
             is_skipped: false
             order: 1
           - value: in-progress
             label: In progress
             color: "#0066cc"
+            icon: circle-dot
             is_completed: false
             is_skipped: false
             order: 2
           - value: done
             label: Done
             color: "#00aa00"
+            icon: circle-check
             is_completed: true
             is_skipped: false
             order: 3
+          - value: cancelled
+            label: Cancelled
+            color: var(--text-muted)
+            icon: circle-x
+            is_completed: true
+            is_skipped: false
+            order: 4
       priority:
-        values: *a3
+        values:
+          - none
+          - low
+          - normal
+          - high
         default: normal
         definitions:
           - value: none

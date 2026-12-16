@@ -12,7 +12,7 @@
   "taskPropertyValue": "",
   "excludedFolders": "TaskNotes/Archive",
   "defaultTaskPriority": "normal",
-  "defaultTaskStatus": "open",
+  "defaultTaskStatus": "to-do",
   "taskFilenameFormat": "title",
   "storeTitleInFilename": true,
   "customFilenameTemplate": "{{title}}",
@@ -187,19 +187,22 @@
       "order": 0,
       "autoArchive": false,
       "autoArchiveDelay": 5,
-      "isSkipped": false
+      "isSkipped": false,
+      "icon": "circle-dashed"
     },
     {
       "id": "open",
-      "value": "open",
-      "label": "Open",
+      "value": "to-do",
+      "label": "To do",
       "color": "#808080",
       "isCompleted": false,
       "excludeFromCycle": false,
       "order": 1,
       "autoArchive": false,
       "autoArchiveDelay": 5,
-      "isSkipped": false
+      "isSkipped": false,
+      "icon": "circle",
+      "nextStatus": "in-progress"
     },
     {
       "id": "in-progress",
@@ -211,7 +214,9 @@
       "order": 2,
       "autoArchive": false,
       "autoArchiveDelay": 5,
-      "isSkipped": false
+      "isSkipped": false,
+      "icon": "circle-dot",
+      "nextStatus": "done"
     },
     {
       "id": "done",
@@ -220,11 +225,25 @@
       "color": "#00aa00",
       "isCompleted": true,
       "excludeFromCycle": false,
-      "nextStatus": "open",
+      "nextStatus": "to-do",
       "order": 3,
-      "autoArchive": false,
+      "autoArchive": true,
       "autoArchiveDelay": 5,
-      "isSkipped": false
+      "isSkipped": false,
+      "icon": "circle-check"
+    },
+    {
+      "id": "cf1811db-6768-4ddb-94df-7b00cdd5ad3a",
+      "value": "cancelled",
+      "label": "Cancelled",
+      "color": "var(--text-muted)",
+      "isCompleted": true,
+      "order": 4,
+      "autoArchive": true,
+      "autoArchiveDelay": 5,
+      "isSkipped": false,
+      "excludeFromCycle": true,
+      "icon": "circle-x"
     }
   ],
   "customPriorities": [

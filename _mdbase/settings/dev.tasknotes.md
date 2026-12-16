@@ -33,17 +33,23 @@ status_behavior:
     exclude_from_cycle: false
     auto_archive: false
     auto_archive_delay_minutes: 5
-  open:
+  to-do:
+    next_status: in-progress
     exclude_from_cycle: false
     auto_archive: false
     auto_archive_delay_minutes: 5
   in-progress:
+    next_status: done
     exclude_from_cycle: false
     auto_archive: false
     auto_archive_delay_minutes: 5
   done:
-    next_status: open
+    next_status: to-do
     exclude_from_cycle: false
-    auto_archive: false
+    auto_archive: true
+    auto_archive_delay_minutes: 5
+  cancelled:
+    exclude_from_cycle: true
+    auto_archive: true
     auto_archive_delay_minutes: 5
 ---
