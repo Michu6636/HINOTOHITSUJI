@@ -23,7 +23,7 @@ template_enabled: false
 template_path: ""
 occurrence_template_enabled: false
 occurrence_template_path: ""
-move_on_archive: false
+move_on_archive: true
 archive_folder: TaskNotes/Archive
 auto_stop_time_tracking_on_complete: true
 reset_body_checkboxes_on_recurrence: false
