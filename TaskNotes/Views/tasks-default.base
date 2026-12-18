@@ -1,6 +1,5 @@
 filters:
   and:
-    - file.hasTag("task")
     - file.inFolder("TaskNotes/Archive") != true
 formulas:
   priorityWeight: if(priority=="none",0,if(priority=="low",1,if(priority=="normal",2,if(priority=="high",3,-1))))
@@ -48,6 +47,7 @@ views:
     name: Today
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - or:
             - and:
@@ -82,6 +82,7 @@ views:
     name: Inbox
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - projects.isEmpty()
         - due.isEmpty()
@@ -112,6 +113,7 @@ views:
     name: Archived
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived")
     order:
       - status
@@ -129,6 +131,7 @@ views:
     name: Manual Order
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
     groupBy:
       property: status
@@ -150,6 +153,9 @@ views:
         direction: DESC
   - type: tasknotesTaskList
     name: All Tasks
+    filters:
+      and:
+        - file.hasTag("task")
     order:
       - status
       - priority
@@ -169,6 +175,7 @@ views:
     name: Not Blocked
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - or:
             - and:
@@ -199,6 +206,7 @@ views:
     name: Overdue
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - or:
             - and:
@@ -233,6 +241,7 @@ views:
     name: This Week
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - or:
             - and:
@@ -269,6 +278,7 @@ views:
     name: Unscheduled
     filters:
       and:
+        - file.hasTag("task")
         - file.hasTag("archived") != true
         - or:
             - and:
@@ -293,4 +303,45 @@ views:
       - file.tasks
     sort:
       - property: status
+        direction: ASC
+  - type: tasknotesTaskList
+    name: Habits
+    filters:
+      and:
+        - file.hasTag("task")
+        - file.hasTag("habit")
+        - status != "done"
+        - status != "cancelled"
+        - file.hasTag("archived") != true
+    groupBy:
+      property: projects
+      direction: ASC
+    order:
+      - priority
+      - scheduled
+      - due
+      - projects
+      - recurrence
+      - complete_instances
+      - file.tags
+    sort:
+      - property: formula.priorityWeight
+        direction: DESC
+      - property: scheduled
+        direction: ASC
+  - type: tasknotesTaskList
+    name: Projects & Areas
+    filters:
+      and:
+        - '!file.hasTag("archived")'
+        - or:
+            - file.hasTag("project")
+            - file.hasTag("area")
+    order:
+      - file.name
+      - status
+      - review
+      - file.tags
+    sort:
+      - property: file.name
         direction: ASC

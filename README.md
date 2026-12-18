@@ -22,8 +22,10 @@ Title Case top-level folders; plugin-owned `TaskNotes/` keeps its name.
 
 Conventions: every task carries the `#task` tag; habits are **recurring tasks
 tagged `#habit`**; a `cancelled` status (with auto-archive) joins the built-in
-statuses with the settings patch. Details in `Areas/Areas.md`,
-`Projects/UNMdP 2027/UNMdP 2027.md`, and each folder's index note.
+statuses with the settings patch. Start habit-note bodies from
+`Templates/Habit task.md`, then edit each one for its actual routine. Details in
+`Areas/Areas.md`, `Projects/UNMdP 2027/UNMdP 2027.md`, and each folder's index
+note.
 
 ## Sync architecture
 
